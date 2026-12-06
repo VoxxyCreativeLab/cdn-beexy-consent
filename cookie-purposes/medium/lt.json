@@ -356,6 +356,7 @@
   "828df419": "Šis slapukas naudojamas siekiant vykdyti skaitmeninės reklamos sandorius, TripleLift biržos keičiasi (arba sinchronizuoja) identifikatoriais su kitomis įmonėmis. Šis slapukas seka, kurios įmonės neseniai buvo sinchronizuotos, kad būtų išvengta pakartotinio sinchronizavimo su tomis pačiomis įmonėmis.",
   "834fa291": "Išsaugo paskirties puslapį, kuris buvo įkeliamas prieš nukreipiant klientą prisijungti.",
   "83c00fbc": "Naudojamas unikaliam įrenginio ID saugoti svetainės elgsenai ir naudojimui sekti",
+  "842a162f": "Nurodo, kad nuosavas svetainės serveris atnaujina jūsų sutikimo pasirinkimą, todėl slapukų juosta jo neišsaugo iš naujo kiekviename puslapyje.",
   "847b8b07": "Šis slapukas nustatomas iškart įkėlus AdCalls JavaScript. Slapukas naudojamas lankytojo nukreipiančiam šaltiniui kuo greičiau saugoti, kad jis nebūtų prarastas. Kai tik įvykdomas JavaScript, šis slapukas iškart ištrinamas.",
   "853c6d38": "Saugo paskutinio jūsų apsilankymo laiką.",
   "8542fa26": "Naudojamas užklausoms, kurios siunčiamos į BlueConic, bet dar negrąžintos, saugoti. Kitos puslapio peržiūros metu, jei BCRevision vis dar turi reikšmių, šios užklausos siunčiamos pakartotinai, kad būtų išvengta duomenų praradimo. Ši informacija dabar saugoma localStorage; kai tai nepavyksta, kaip atsarginis variantas naudojamas slapukų sprendimas.",

@@ -76,6 +76,7 @@
   "7df91853": "Sleduje aktivitu uživatele a interakci s reklamou pro cílenou reklamu.",
   "7e16f8bf": "Ukládá referenci kliknutí na reklamu v ChatGPT pro přiřazení konverzí.",
   "814525f0": "Identifikuje vracející se návštěvníky napříč relacemi chatu.",
+  "842a162f": "Označuje, že vlastní server webu obnovuje vaši volbu souhlasu, takže ji banner neukládá znovu na každé stránce.",
   "853c6d38": "Ukládá čas vaší poslední návštěvy.",
   "87255c9b": "Ukládá vlastnosti událostí nastavené přes rozhraní analytics API.",
   "8766254f": "Ukládá kliknutí na reklamu Snapchat.",

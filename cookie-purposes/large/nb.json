@@ -820,6 +820,7 @@
   "838ad19b": "Denne informasjonskapselen leveres vanligvis av PayPal og støtter betalingstjenester på nettstedet.",
   "83c00fbc": "Brukes til å lagre en unik enhets-ID for sporing av atferd og bruk av nettstedet",
   "83f7c191": "Denne informasjonskapselen settes av Quantcast, som presenterer målrettede annonser. Lagrer nettleser- og HTTP-forespørselsinformasjon.",
+  "842a162f": "Indikerer at nettstedets egen server fornyer samtykkevalget ditt, slik at banneret ikke lagrer det på nytt på hver side.",
   "847b8b07": "Denne informasjonskapselen settes så snart AdCalls-JavaScriptet lastes inn. Informasjonskapselen brukes til å lagre den besøkendes henvisende kilde så raskt som mulig, slik at den ikke kan gå tapt. Så snart JavaScriptet er kjørt, slettes denne informasjonskapselen umiddelbart.",
   "849dedf9": "Denne informasjonskapselen brukes til å lagre brukerens nettleserhistorikk",
   "84d5d8db": "Denne informasjonskapselen brukes av TripAdvisor til å spore returner-til-URL-en etter autentisering",

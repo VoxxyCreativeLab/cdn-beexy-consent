@@ -356,6 +356,7 @@
   "828df419": "Ezt a sütit a digitális hirdetésben való tranzakcióhoz használják, a TripleLift tőzsdéi azonosítókat cserélnek (vagy szinkronizálnak) más vállalatokkal. Ez a süti nyomon követi, mely vállalatokat szinkronizálták nemrég, hogy elkerüljék az ugyanazon vállalatokkal való ismételt szinkronizálást.",
   "834fa291": "Megőrzi azt a céloldalt, amely betöltődött, mielőtt az ügyfelet a bejelentkezéshez irányították.",
   "83c00fbc": "Egyedi eszközazonosító tárolására szolgál a webhely viselkedésének és használatának nyomon követéséhez.",
+  "842a162f": "Jelzi, hogy a webhely saját szervere megújítja az Ön hozzájárulási választását, így a banner nem menti el újra minden oldalon.",
   "847b8b07": "Ez a süti azonnal beállításra kerül, amint az AdCalls JavaScript betöltődik. A sütit a látogató hivatkozójának lehető leggyorsabb tárolására használják, hogy ne vesszen el. Amint a JavaScript végrehajtódott, ez a süti azonnal törlésre kerül.",
   "853c6d38": "Tárolja az Ön legutóbbi látogatásának időpontját.",
   "8542fa26": "Azon kérések tárolására szolgál, amelyeket a BlueConic felé küldtek, de még nem érkezett rájuk válasz. A következő oldalmegtekintéskor, ha a BCRevision még tartalmaz értékeket, ezek a kérések újraküldésre kerülnek az adatvesztés elkerülése érdekében. Ezt az információt ma már a localStorage tárolja; ha ez sikertelen, a süti megoldás kerül használatra tartalékként.",

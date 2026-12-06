@@ -76,6 +76,7 @@
   "7df91853": "Seuraa käyttäjän aktiviteettia ja mainosten kanssa tapahtuvaa vuorovaikutusta kohdennettua mainontaa varten",
   "7e16f8bf": "Tallentaa ChatGPT-mainoksen klikkausviitteen konversioiden kohdistamista varten.",
   "814525f0": "Tunnistaa palaavat kävijät eri chat-istuntojen välillä",
+  "842a162f": "Osoittaa, että sivuston oma palvelin uusii suostumusvalintasi, joten banneri ei tallenna sitä uudelleen jokaisella sivulla.",
   "853c6d38": "Tallentaa viimeisimmän käyntisi ajankohdan.",
   "87255c9b": "Tallentaa analytiikka-API:n kautta asetetut tapahtumaominaisuudet.",
   "8766254f": "Tallentaa Snapchat-mainosnapsautuksen.",

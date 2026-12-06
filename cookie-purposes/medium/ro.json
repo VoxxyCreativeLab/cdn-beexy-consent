@@ -356,6 +356,7 @@
   "828df419": "Acest cookie este folosit pentru a tranzacționa în publicitatea digitală; schimburile TripleLift schimbă (sau sincronizează) identificatori cu alte companii. Acest cookie ține evidența companiilor care au fost sincronizate recent pentru a evita sincronizarea repetată cu aceleași companii.",
   "834fa291": "Păstrează pagina de destinație care se încărca înainte ca clientul să fie direcționat spre autentificare.",
   "83c00fbc": "Folosit pentru a stoca un ID unic de dispozitiv pentru urmărirea comportamentului și a utilizării site-ului web",
+  "842a162f": "Indică faptul că serverul propriu al site-ului reînnoiește alegerea dumneavoastră privind consimțământul, astfel încât bannerul să nu o salveze din nou pe fiecare pagină.",
   "847b8b07": "Acest cookie este setat de îndată ce este încărcat JavaScript-ul AdCalls. Cookie-ul este folosit pentru a stoca referrer-ul vizitatorului cât mai rapid posibil, astfel încât să nu poată fi pierdut. De îndată ce JavaScript-ul a fost executat, acest cookie este șters imediat.",
   "853c6d38": "Stochează ora ultimei dumneavoastră vizite.",
   "8542fa26": "Utilizat pentru a stoca solicitările trimise către BlueConic, dar care nu au fost încă returnate. La următoarea afișare de pagină, dacă BCRevision încă conține valori, acele solicitări sunt trimise din nou, pentru a preveni pierderea de date. Aceste informații sunt acum stocate în localStorage; când acest lucru eșuează, soluția cu cookie este utilizată ca rezervă.",

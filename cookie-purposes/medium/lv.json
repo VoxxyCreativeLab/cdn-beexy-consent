@@ -356,6 +356,7 @@
   "828df419": "Šo sīkdatni izmanto, lai veiktu darījumus digitālajā reklāmā, TripleLift apmainās (vai sinhronizē) identifikatorus ar citiem uzņēmumiem. Šī sīkdatne seko līdzi tam, kuri uzņēmumi nesen ir sinhronizēti, lai izvairītos no atkārtotas sinhronizācijas ar tiem pašiem uzņēmumiem.",
   "834fa291": "Saglabā mērķa lapu, kas tika ielādēta, pirms klients tika novirzīts uz pieteikšanos.",
   "83c00fbc": "Izmanto, lai glabātu unikālu ierīces ID vietnes izmantošanas un uzvedības izsekošanai",
+  "842a162f": "Norāda, ka vietnes pašas serveris atjauno jūsu piekrišanas izvēli, tāpēc baneris to nesaglabā atkārtoti katrā lapā.",
   "847b8b07": "Šī sīkdatne tiek iestatīta, tiklīdz tiek ielādēts AdCalls JavaScript. Sīkdatni izmanto, lai pēc iespējas ātrāk glabātu apmeklētāja novirzītāju, lai tas netiktu zaudēts. Tiklīdz JavaScript ir izpildīts, šī sīkdatne tiek nekavējoties izdzēsta.",
   "853c6d38": "Saglabā jūsu pēdējā apmeklējuma laiku.",
   "8542fa26": "Izmanto, lai glabātu pieprasījumus, kas nosūtīti uz BlueConic, bet vēl nav atgriezti. Nākamajā lapas skatījumā, ja BCRevision joprojām satur vērtības, šie pieprasījumi tiek nosūtīti vēlreiz, lai novērstu datu zudumu. Šī informācija tagad tiek glabāta localStorage; ja tas neizdodas, tiek izmantots sīkdatnes risinājums kā rezerve.",

@@ -356,6 +356,7 @@
   "828df419": "Dieses Cookie wird verwendet, um im digitalen Werbehandel Kennungen mit anderen Unternehmen ueber TripleLift-Exchanges auszutauschen (zu synchronisieren). Dieses Cookie verfolgt, welche Unternehmen kuerzlich synchronisiert wurden, um eine wiederholte Synchronisierung mit denselben Unternehmen zu vermeiden.",
   "834fa291": "Bewahrt die Zielseite, die geladen wurde, bevor der Kunde zur Anmeldung weitergeleitet wurde.",
   "83c00fbc": "Wird verwendet, um eine eindeutige Geraete-ID zur Verfolgung des Verhaltens und der Nutzung der Website zu speichern",
+  "842a162f": "Zeigt an, dass der eigene Server der Website Ihre Einwilligungsentscheidung erneuert, sodass das Banner sie nicht auf jeder Seite erneut speichert.",
   "847b8b07": "Dieses Cookie wird gesetzt, sobald das AdCalls-JavaScript geladen wird. Das Cookie wird verwendet, um den Verweis des Besuchers so schnell wie moeglich zu speichern, damit er nicht verloren geht. Sobald das JavaScript ausgefuehrt wurde, wird dieses Cookie sofort geloescht.",
   "853c6d38": "Speichert den Zeitpunkt Ihres letzten Besuchs.",
   "8542fa26": "Speichert Anfragen, die an BlueConic gesendet wurden, aber noch nicht zurückgekehrt sind. Beim nächsten Seitenaufruf werden diese Anfragen erneut gesendet, falls BCRevision noch Werte enthält, um Datenverlust zu verhindern. Diese Information wird inzwischen im localStorage gespeichert; schlägt dies fehl, wird die Cookie-Lösung als Fallback genutzt.",

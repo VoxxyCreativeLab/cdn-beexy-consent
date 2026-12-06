@@ -1613,6 +1613,13 @@
         "provider": "Beexy Consent",
         "duration": "5 minutes",
         "purpose": "Marks the reload after your cookie choice, so that page is counted once"
+      },
+      {
+        "name": "_bx_csb",
+        "category": "necessary",
+        "provider": "Beexy Identity",
+        "duration": "30 minutes",
+        "purpose": "Shows that the site's own server renews your consent choice, so the banner does not write it again on every page"
       }
     ]
   },

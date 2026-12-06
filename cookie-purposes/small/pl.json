@@ -76,6 +76,7 @@
   "7df91853": "Śledzi aktywność użytkownika i zaangażowanie w reklamy na potrzeby reklamy ukierunkowanej.",
   "7e16f8bf": "Przechowuje identyfikator kliknięcia reklamy w ChatGPT do przypisywania konwersji.",
   "814525f0": "Identyfikuje powracających odwiedzających w różnych sesjach czatu.",
+  "842a162f": "Wskazuje, że własny serwer witryny odnawia Twój wybór dotyczący zgody, dzięki czemu baner nie zapisuje go ponownie na każdej stronie.",
   "853c6d38": "Zapisuje czas Twojej ostatniej wizyty.",
   "87255c9b": "Przechowuje właściwości zdarzeń ustawione za pośrednictwem interfejsu API analityki.",
   "8766254f": "Zapisuje kliknięcie reklamy Snapchat.",

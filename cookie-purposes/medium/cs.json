@@ -356,6 +356,7 @@
   "828df419": "Tento soubor cookie slouží k transakcím v digitální reklamě, kdy si burzy TripleLift vyměňují (synchronizují) identifikátory s jinými společnostmi. Tento soubor cookie sleduje, které společnosti byly nedávno synchronizovány, aby se zabránilo opakované synchronizaci se stejnými společnostmi.",
   "834fa291": "Zachovává cílovou stránku, která se načítala předtím, než byl zákazník přesměrován k přihlášení.",
   "83c00fbc": "Slouží k uložení jedinečného ID zařízení pro sledování chování a používání webu.",
+  "842a162f": "Označuje, že vlastní server webu obnovuje vaši volbu souhlasu, takže ji banner neukládá znovu na každé stránce.",
   "847b8b07": "Tento soubor cookie se nastaví, jakmile se načte JavaScript AdCalls. Slouží k co nejrychlejšímu uložení odkazujícího webu (referrer) návštěvníka, aby nemohl být ztracen. Jakmile se JavaScript spustí, tento soubor cookie se okamžitě smaže.",
   "853c6d38": "Ukládá čas vaší poslední návštěvy.",
   "8542fa26": "Slouží k ukládání požadavků odeslaných do BlueConic, které se dosud nevrátily. Při příštím zobrazení stránky, pokud BCRevision stále obsahuje hodnoty, jsou tyto požadavky odeslány znovu, aby se zabránilo ztrátě dat. Tyto informace se nyní ukládají do localStorage; pokud to selže, použije se jako záloha řešení s cookie.",

@@ -356,6 +356,7 @@
   "828df419": "Ce cookie sert a effectuer des transactions dans la publicite numerique, les echanges TripleLift synchronisent des identifiants avec d'autres entreprises. Ce cookie garde la trace des entreprises recemment synchronisees afin d'eviter de se synchroniser de maniere repetee avec les memes entreprises.",
   "834fa291": "Preserve la page de destination qui se chargeait avant que le client ne soit redirige vers la connexion.",
   "83c00fbc": "Sert a stocker un identifiant d'appareil unique pour suivre le comportement et l'utilisation du site web.",
+  "842a162f": "Indique que le propre serveur du site renouvelle votre choix de consentement, afin que la bannière ne l'enregistre pas à nouveau sur chaque page.",
   "847b8b07": "Ce cookie est defini des que le JavaScript d'AdCalls est charge. Le cookie sert a stocker le referent du visiteur le plus rapidement possible, afin qu'il ne soit pas perdu. Des que le JavaScript a ete execute, ce cookie est immediatement supprime.",
   "853c6d38": "Enregistre l'heure de votre dernière visite.",
   "8542fa26": "Sert à stocker les requêtes envoyées à BlueConic mais qui n'ont pas encore abouti. Lors de la page suivante, si BCRevision contient encore des valeurs, ces requêtes sont renvoyées afin d'éviter toute perte de données. Cette information est désormais conservée dans le localStorage ; en cas d'échec, la solution par cookie est utilisée comme solution de repli.",

@@ -820,6 +820,7 @@
   "838ad19b": "Ovaj kolačić obično pruža PayPal i podržava platne usluge na web stranici.",
   "83c00fbc": "Koristi se za pohranu jedinstvenog ID-a uređaja za praćenje ponašanja i korištenja web stranice.",
   "83f7c191": "Ovaj kolačić postavlja Quantcast, koji predstavlja ciljano oglašavanje. Pohranjuje informacije o pregledniku i HTTP zahtjevu.",
+  "842a162f": "Označava da vlastiti poslužitelj web-mjesta obnavlja vaš odabir privole, tako da ga baner ne sprema ponovno na svakoj stranici.",
   "847b8b07": "Ovaj kolačić postavlja se čim se učita AdCalls JavaScript. Kolačić se koristi za što bržu pohranu posjetiteljeve preporuke, kako se ne bi mogla izgubiti. Čim se JavaScript izvrši, ovaj se kolačić odmah briše.",
   "849dedf9": "Ovaj kolačić koristi se za pohranu korisnikove povijesti pregledavanja.",
   "84d5d8db": "Ovaj kolačić koristi TripAdvisor za praćenje povratnog URL-a nakon autentifikacije.",

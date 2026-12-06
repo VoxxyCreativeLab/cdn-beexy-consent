@@ -356,6 +356,7 @@
   "828df419": "Ovaj kolačić koristi se radi obavljanja transakcija u digitalnom oglašavanju; TripleLift razmjenjuje (ili sinkronizira) identifikatore s drugim tvrtkama. Ovaj kolačić prati koje su tvrtke nedavno sinkronizirane kako bi se izbjeglo ponovljeno sinkroniziranje s istim tvrtkama.",
   "834fa291": "Čuva odredišnu stranicu koja se učitavala prije nego što je kupac preusmjeren na prijavu.",
   "83c00fbc": "Koristi se za pohranu jedinstvenog ID-a uređaja za praćenje ponašanja i korištenja web stranice.",
+  "842a162f": "Označava da vlastiti poslužitelj web-mjesta obnavlja vaš odabir privole, tako da ga baner ne sprema ponovno na svakoj stranici.",
   "847b8b07": "Ovaj kolačić postavlja se čim se učita AdCalls JavaScript. Kolačić se koristi za što bržu pohranu posjetiteljeve preporuke, kako se ne bi mogla izgubiti. Čim se JavaScript izvrši, ovaj se kolačić odmah briše.",
   "853c6d38": "Pohranjuje vrijeme vašeg posljednjeg posjeta.",
   "8542fa26": "Koristi se za pohranu zahtjeva koji se šalju u BlueConic, ali još nisu vraćeni. Pri sljedećem pregledu stranice, ako BCRevision i dalje sadrži vrijednosti, ti se zahtjevi ponovno šalju kako bi se spriječio gubitak podataka. Te se informacije sada pohranjuju u localStorage; kada to ne uspije, kolačić se koristi kao rezerva.",

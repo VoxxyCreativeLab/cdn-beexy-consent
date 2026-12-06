@@ -76,6 +76,7 @@
   "7df91853": "Sporer brugeraktivitet og annonceengagement til målrettet annoncering",
   "7e16f8bf": "Gemmer klikreferencen fra en ChatGPT-annonce til tilskrivning af konverteringer.",
   "814525f0": "Identificerer tilbagevendende besøgende på tværs af chatsessioner",
+  "842a162f": "Angiver, at webstedets egen server fornyer dit samtykkevalg, så banneret ikke gemmer det igen på hver side.",
   "853c6d38": "Gemmer tidspunktet for dit seneste besøg.",
   "87255c9b": "Gemmer hændelsesegenskaber, der er angivet via analytics-API'en.",
   "8766254f": "Gemmer annoncekliket fra Snapchat.",

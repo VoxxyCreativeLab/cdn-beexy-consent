@@ -356,6 +356,7 @@
   "828df419": "Cookie này được dùng để giao dịch trong quảng cáo kỹ thuật số, các sàn TripleLift trao đổi (hoặc đồng bộ) các định danh với các công ty khác. Cookie này theo dõi những công ty nào gần đây đã được đồng bộ nhằm tránh đồng bộ lặp lại với cùng các công ty.",
   "834fa291": "Lưu giữ trang đích đang được tải trước khi khách hàng được chuyển hướng đến đăng nhập.",
   "83c00fbc": "Được dùng để lưu trữ một Device ID duy nhất nhằm theo dõi hành vi và việc sử dụng trang web",
+  "842a162f": "Cho biết máy chủ riêng của trang web làm mới lựa chọn đồng ý của bạn, nên biểu ngữ không lưu lựa chọn đó lần nữa trên mỗi trang.",
   "847b8b07": "Cookie này được đặt ngay khi JavaScript của AdCalls được tải. Cookie được dùng để lưu trữ nguồn giới thiệu của khách truy cập nhanh nhất có thể, để nó không bị mất. Ngay khi JavaScript đã được thực thi, cookie này lập tức bị xóa.",
   "853c6d38": "Lưu thời gian của lượt truy cập gần nhất của bạn.",
   "8542fa26": "Được dùng để lưu các yêu cầu gửi đến BlueConic nhưng chưa được phản hồi. Ở lần xem trang tiếp theo, nếu BCRevision vẫn chứa giá trị, các yêu cầu đó sẽ được gửi lại để tránh mất dữ liệu. Thông tin này hiện được lưu trong localStorage; khi cách này thất bại, giải pháp cookie được dùng làm dự phòng.",

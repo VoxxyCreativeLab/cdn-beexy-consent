@@ -820,6 +820,7 @@
   "838ad19b": "Selle küpsise pakub üldjuhul PayPal ja see toetab veebisaidi makseteenuseid.",
   "83c00fbc": "Kasutatakse kordumatu seadme ID salvestamiseks veebisaidi käitumise ja kasutamise jälgimiseks.",
   "83f7c191": "Selle küpsise määrab Quantcast, kes esitab sihitud reklaami. Salvestab brauseri ja HTTP-päringu teabe.",
+  "842a162f": "Näitab, et saidi enda server uuendab teie nõusolekuvalikut, nii et küpsiseriba ei salvesta seda igal lehel uuesti.",
   "847b8b07": "See küpsis määratakse kohe, kui AdCallsi JavaScript laaditakse. Küpsist kasutatakse külastaja suunaja võimalikult kiireks salvestamiseks, et seda ei saaks kaotada. Niipea kui JavaScript on käivitatud, kustutatakse see küpsis kohe.",
   "849dedf9": "Seda küpsist kasutatakse kasutaja sirvimisajaloo salvestamiseks.",
   "84d5d8db": "Seda küpsist kasutab TripAdvisor, et jälgida pärast autentimist tagasi suunatavat URL-i.",

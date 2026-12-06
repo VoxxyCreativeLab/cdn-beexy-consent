@@ -76,6 +76,7 @@
   "7df91853": "Hace seguimiento de la actividad del usuario y de la interacción con anuncios para la publicidad segmentada",
   "7e16f8bf": "Almacena la referencia del clic en un anuncio de ChatGPT para atribuir conversiones.",
   "814525f0": "Identifica a los visitantes recurrentes a través de las sesiones de chat",
+  "842a162f": "Indica que el propio servidor del sitio renueva su elección de consentimiento, por lo que el banner no la vuelve a guardar en cada página.",
   "853c6d38": "Almacena la hora de su última visita.",
   "87255c9b": "Almacena las propiedades de los eventos establecidas mediante la API de analítica.",
   "8766254f": "Almacena el clic en un anuncio de Snapchat.",

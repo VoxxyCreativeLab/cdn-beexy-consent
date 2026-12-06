@@ -356,6 +356,7 @@
   "828df419": "Seda küpsist kasutatakse digitaalse reklaami tehingute tegemiseks, TripleLift vahetab (või sünkroonib) identifikaatoreid teiste ettevõtetega. See küpsis jälgib, milliste ettevõtetega on hiljuti sünkroonitud, et vältida samade ettevõtetega korduvat sünkroonimist.",
   "834fa291": "Säilitab sihtlehe, mis laadis enne, kui klient suunati sisselogimisse.",
   "83c00fbc": "Kasutatakse kordumatu seadme ID salvestamiseks veebisaidi käitumise ja kasutamise jälgimiseks.",
+  "842a162f": "Näitab, et saidi enda server uuendab teie nõusolekuvalikut, nii et küpsiseriba ei salvesta seda igal lehel uuesti.",
   "847b8b07": "See küpsis määratakse kohe, kui AdCallsi JavaScript laaditakse. Küpsist kasutatakse külastaja suunaja võimalikult kiireks salvestamiseks, et seda ei saaks kaotada. Niipea kui JavaScript on käivitatud, kustutatakse see küpsis kohe.",
   "853c6d38": "Salvestab teie viimase külastuse aja.",
   "8542fa26": "Kasutatakse BlueConicile saadetud, kuid veel mitte tagastatud päringute salvestamiseks. Järgmisel lehevaatel saadetakse need päringud uuesti, kui BCRevision sisaldab endiselt väärtusi, et vältida andmekadu. See teave salvestatakse nüüd localStorage'is; selle ebaõnnestumisel kasutatakse varuvariandina küpsiselahendust.",

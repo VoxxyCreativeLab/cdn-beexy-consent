@@ -76,6 +76,7 @@
   "7df91853": "Spårar användaraktivitet och annonsinteraktion för riktad annonsering",
   "7e16f8bf": "Lagrar klickreferensen från en ChatGPT-annons för tillskrivning av konverteringar.",
   "814525f0": "Identifierar återkommande besökare över chattsessioner",
+  "842a162f": "Anger att webbplatsens egen server förnyar ditt samtyckesval, så att bannern inte sparar det igen på varje sida.",
   "853c6d38": "Lagrar tidpunkten för ditt senaste besök.",
   "87255c9b": "Lagrar händelseegenskaper som ställts in via analytics-API:et.",
   "8766254f": "Lagrar annonsklicket från Snapchat.",

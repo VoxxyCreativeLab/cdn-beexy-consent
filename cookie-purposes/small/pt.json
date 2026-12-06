@@ -76,6 +76,7 @@
   "7df91853": "Acompanha a atividade do utilizador e a interação com anúncios para publicidade direcionada.",
   "7e16f8bf": "Armazena a referência do clique num anúncio do ChatGPT para a atribuição de conversões.",
   "814525f0": "Identifica visitantes recorrentes entre sessões de chat.",
+  "842a162f": "Indica que o servidor próprio do site renova a sua escolha de consentimento, para que o banner não a volte a guardar em cada página.",
   "853c6d38": "Armazena a hora da sua última visita.",
   "87255c9b": "Armazena as propriedades de eventos definidas através da API de analítica.",
   "8766254f": "Armazena o clique no anúncio do Snapchat.",

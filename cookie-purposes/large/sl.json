@@ -820,6 +820,7 @@
   "838ad19b": "Ta piškotek običajno zagotavlja PayPal in podpira plačilne storitve na spletnem mestu.",
   "83c00fbc": "Uporablja se za shranjevanje edinstvenega ID-ja naprave za sledenje vedenju in uporabi spletnega mesta.",
   "83f7c191": "Ta piškotek nastavi Quantcast, ki prikazuje ciljano oglaševanje. Shranjuje informacije o brskalniku in zahtevah HTTP.",
+  "842a162f": "Označuje, da lastni strežnik spletnega mesta obnavlja vašo izbiro glede soglasja, zato je pasica ne shranjuje znova na vsaki strani.",
   "847b8b07": "Ta piškotek se nastavi takoj, ko se naloži JavaScript AdCalls. Piškotek se uporablja za čim hitrejše shranjevanje napotitelja obiskovalca, da se ne izgubi. Takoj ko se JavaScript izvede, se ta piškotek nemudoma izbriše.",
   "849dedf9": "Ta piškotek se uporablja za shranjevanje uporabnikove zgodovine brskanja.",
   "84d5d8db": "Ta piškotek uporablja TripAdvisor za sledenje URL-ju za vrnitev po avtentikaciji.",

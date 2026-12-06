@@ -356,6 +356,7 @@
   "828df419": "Tätä evästettä käytetään digitaalisen mainonnan transaktioissa, joissa TripleLift vaihtaa (eli synkronoi) tunnisteita muiden yritysten kanssa. Tämä eväste pitää kirjaa siitä, mitkä yritykset on hiljattain synkronoitu, jotta vältetään toistuva synkronointi samojen yritysten kanssa.",
   "834fa291": "Säilyttää kohdesivun, joka oli latautumassa ennen kuin asiakas ohjattiin kirjautumaan sisään.",
   "83c00fbc": "Käytetään yksilöllisen laitetunnuksen tallentamiseen verkkosivuston käyttäytymisen ja käytön seuraamiseksi",
+  "842a162f": "Osoittaa, että sivuston oma palvelin uusii suostumusvalintasi, joten banneri ei tallenna sitä uudelleen jokaisella sivulla.",
   "847b8b07": "Tämä eväste asetetaan heti, kun AdCalls JavaScript ladataan. Evästettä käytetään tallentamaan kävijän viittauslähde (referrer) mahdollisimman nopeasti, jotta se ei katoa. Heti kun JavaScript on suoritettu, tämä eväste poistetaan välittömästi.",
   "853c6d38": "Tallentaa viimeisimmän käyntisi ajankohdan.",
   "8542fa26": "Käytetään tallentamaan pyynnöt, jotka lähetetään BlueConiciin mutta jotka eivät ole vielä palautuneet. Seuraavalla sivunäytöllä, jos BCRevision sisältää yhä arvoja, nämä pyynnöt lähetetään uudelleen tietojen menetyksen estämiseksi. Tämä tieto tallennetaan nykyään localStorageen, ja kun se epäonnistuu, käytetään evästeratkaisua varajärjestelmänä.",

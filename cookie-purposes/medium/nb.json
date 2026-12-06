@@ -356,6 +356,7 @@
   "828df419": "Denne informasjonskapselen brukes for å kunne handle med digital annonsering, der TripleLift utveksler (eller synkroniserer) identifikatorer med andre selskaper. Denne informasjonskapselen holder oversikt over hvilke selskaper som nylig er synkronisert, for å unngå å synkronisere med de samme selskapene gjentatte ganger.",
   "834fa291": "Bevarer destinasjonssiden som var i ferd med å lastes inn før kunden ble omdirigert til innlogging.",
   "83c00fbc": "Brukes til å lagre en unik enhets-ID for sporing av atferd og bruk av nettstedet",
+  "842a162f": "Indikerer at nettstedets egen server fornyer samtykkevalget ditt, slik at banneret ikke lagrer det på nytt på hver side.",
   "847b8b07": "Denne informasjonskapselen settes så snart AdCalls-JavaScriptet lastes inn. Informasjonskapselen brukes til å lagre den besøkendes henvisende kilde så raskt som mulig, slik at den ikke kan gå tapt. Så snart JavaScriptet er kjørt, slettes denne informasjonskapselen umiddelbart.",
   "853c6d38": "Lagrer tidspunktet for det siste besøket ditt.",
   "8542fa26": "Brukes til å lagre forespørsler som sendes til BlueConic, men som ennå ikke er besvart. Ved neste sidevisning, hvis BCRevision fortsatt inneholder verdier, sendes disse forespørslene på nytt for å forhindre tap av data. Denne informasjonen lagres nå i localStorage; når dette mislykkes, brukes informasjonskapsel-løsningen som reserve.",

@@ -76,6 +76,7 @@
   "7df91853": "Prati aktivnost korisnika i angažman s oglasima za ciljano oglašavanje.",
   "7e16f8bf": "Pohranjuje referencu klika na oglas u ChatGPT-u za pripisivanje konverzija.",
   "814525f0": "Identificira posjetitelje koji se vraćaju kroz sesije razgovora.",
+  "842a162f": "Označava da vlastiti poslužitelj web-mjesta obnavlja vaš odabir privole, tako da ga baner ne sprema ponovno na svakoj stranici.",
   "853c6d38": "Pohranjuje vrijeme vašeg posljednjeg posjeta.",
   "87255c9b": "Pohranjuje svojstva događaja postavljena putem Analytics API-ja.",
   "8766254f": "Pohranjuje klik na Snapchat oglas.",

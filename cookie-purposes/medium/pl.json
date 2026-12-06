@@ -356,6 +356,7 @@
   "828df419": "Ten plik cookie jest używany w celu prowadzenia transakcji w reklamie cyfrowej. Giełdy TripleLift wymieniają (synchronizują) identyfikatory z innymi firmami. Ten plik cookie śledzi, które firmy zostały ostatnio zsynchronizowane, aby uniknąć powtarzającej się synchronizacji z tymi samymi firmami.",
   "834fa291": "Zachowuje stronę docelową, która była wczytywana, zanim klient został przekierowany do logowania.",
   "83c00fbc": "Służy do przechowywania unikalnego identyfikatora urządzenia na potrzeby śledzenia zachowania i korzystania z witryny.",
+  "842a162f": "Wskazuje, że własny serwer witryny odnawia Twój wybór dotyczący zgody, dzięki czemu baner nie zapisuje go ponownie na każdej stronie.",
   "847b8b07": "Ten plik cookie jest ustawiany natychmiast po wczytaniu skryptu JavaScript AdCalls. Służy do jak najszybszego zapisania źródła odsyłającego (referrer) odwiedzającego, aby nie mogło zostać utracone. Po wykonaniu skryptu JavaScript ten plik cookie jest natychmiast usuwany.",
   "853c6d38": "Zapisuje czas Twojej ostatniej wizyty.",
   "8542fa26": "Służy do przechowywania żądań wysyłanych do BlueConic, które nie zostały jeszcze zwrócone. Przy kolejnym wyświetleniu strony, jeśli BCRevision nadal zawiera wartości, żądania te są wysyłane ponownie, aby zapobiec utracie danych. Informacje te są teraz przechowywane w localStorage; gdy to zawiedzie, rozwiązanie oparte na pliku cookie jest używane jako rezerwa.",

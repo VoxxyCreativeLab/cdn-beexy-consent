@@ -820,6 +820,7 @@
   "838ad19b": "Šį slapuką paprastai teikia PayPal ir jis palaiko mokėjimo paslaugas svetainėje.",
   "83c00fbc": "Naudojamas unikaliam įrenginio ID saugoti svetainės elgsenai ir naudojimui sekti",
   "83f7c191": "Šį slapuką nustato Quantcast, kuris pateikia tikslinę reklamą. Saugo naršyklės ir HTTP užklausos informaciją.",
+  "842a162f": "Nurodo, kad nuosavas svetainės serveris atnaujina jūsų sutikimo pasirinkimą, todėl slapukų juosta jo neišsaugo iš naujo kiekviename puslapyje.",
   "847b8b07": "Šis slapukas nustatomas iškart įkėlus AdCalls JavaScript. Slapukas naudojamas lankytojo nukreipiančiam šaltiniui kuo greičiau saugoti, kad jis nebūtų prarastas. Kai tik įvykdomas JavaScript, šis slapukas iškart ištrinamas.",
   "849dedf9": "Šis slapukas naudojamas vartotojo naršymo istorijai saugoti",
   "84d5d8db": "Šį slapuką TripAdvisor naudoja grįžimo URL po autentifikavimo sekti",

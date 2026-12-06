@@ -356,6 +356,7 @@
   "828df419": "Ta piškotek se uporablja za poslovanje v digitalnem oglaševanju, izmenjave TripleLift izmenjujejo (ali sinhronizirajo) identifikatorje z drugimi podjetji. Ta piškotek spremlja, katera podjetja so bila nedavno sinhronizirana, da se prepreči ponavljajoča se sinhronizacija z istimi podjetji.",
   "834fa291": "Ohranja ciljno stran, ki se je nalagala, preden je bila stranka usmerjena na prijavo.",
   "83c00fbc": "Uporablja se za shranjevanje edinstvenega ID-ja naprave za sledenje vedenju in uporabi spletnega mesta.",
+  "842a162f": "Označuje, da lastni strežnik spletnega mesta obnavlja vašo izbiro glede soglasja, zato je pasica ne shranjuje znova na vsaki strani.",
   "847b8b07": "Ta piškotek se nastavi takoj, ko se naloži JavaScript AdCalls. Piškotek se uporablja za čim hitrejše shranjevanje napotitelja obiskovalca, da se ne izgubi. Takoj ko se JavaScript izvede, se ta piškotek nemudoma izbriše.",
   "853c6d38": "Shrani čas vašega zadnjega obiska.",
   "8542fa26": "Uporablja se za shranjevanje zahtev, ki so poslane storitvi BlueConic, a se še niso vrnile. Ob naslednjem ogledu strani, če BCRevision še vedno vsebuje vrednosti, se te zahteve pošljejo znova, da se prepreči izguba podatkov. Te informacije se zdaj shranjujejo v localStorage; kadar to ne uspe, se kot nadomestna rešitev uporabi piškotek.",

@@ -820,6 +820,7 @@
   "838ad19b": "Tämän evästeen tarjoaa yleensä PayPal, ja se tukee verkkosivuston maksupalveluja.",
   "83c00fbc": "Käytetään yksilöllisen laitetunnuksen tallentamiseen verkkosivuston käyttäytymisen ja käytön seuraamiseksi",
   "83f7c191": "Tämän evästeen asettaa Quantcast, joka esittää kohdennettua mainontaa. Tallentaa selain- ja HTTP-pyyntötiedot.",
+  "842a162f": "Osoittaa, että sivuston oma palvelin uusii suostumusvalintasi, joten banneri ei tallenna sitä uudelleen jokaisella sivulla.",
   "847b8b07": "Tämä eväste asetetaan heti, kun AdCalls JavaScript ladataan. Evästettä käytetään tallentamaan kävijän viittauslähde (referrer) mahdollisimman nopeasti, jotta se ei katoa. Heti kun JavaScript on suoritettu, tämä eväste poistetaan välittömästi.",
   "849dedf9": "Tätä evästettä käytetään käyttäjän selaushistorian tallentamiseen",
   "84d5d8db": "Tätä evästettä käyttää TripAdvisor seuratakseen todennuksen jälkeistä return-to-URL-osoitetta",

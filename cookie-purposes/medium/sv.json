@@ -356,6 +356,7 @@
   "828df419": "Denna cookie används för att kunna genomföra transaktioner inom digital annonsering, TripleLift-börser utbyter (eller synkroniserar) identifierare med andra företag. Denna cookie håller reda på vilka företag som nyligen har synkroniserats för att undvika upprepad synkronisering med samma företag.",
   "834fa291": "Bevarar destinationssidan som laddades innan kunden dirigerades till inloggning.",
   "83c00fbc": "Används för att lagra ett unikt enhets-ID för att spåra beteende och användning av webbplatsen",
+  "842a162f": "Anger att webbplatsens egen server förnyar ditt samtyckesval, så att bannern inte sparar det igen på varje sida.",
   "847b8b07": "Denna cookie sätts så snart AdCalls JavaScript laddas. Cookien används för att lagra besökarens hänvisning så snabbt som möjligt, så att den inte kan gå förlorad. Så snart JavaScript har körts raderas denna cookie omedelbart.",
   "853c6d38": "Lagrar tidpunkten för ditt senaste besök.",
   "8542fa26": "Används för att lagra förfrågningar som skickas till BlueConic men som ännu inte har returnerats. Vid nästa sidvisning, om BCRevision fortfarande innehåller värden, skickas dessa förfrågningar igen för att förhindra dataförlust. Denna information lagras nu i localStorage; om detta misslyckas används cookielösningen som reserv.",

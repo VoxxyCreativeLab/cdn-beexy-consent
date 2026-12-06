@@ -356,6 +356,7 @@
   "828df419": "Bu çerez, dijital reklamcılıkta işlem yapmak için kullanılır; TripleLift, tanımlayıcıları diğer şirketlerle değiştirir (veya senkronize eder). Bu çerez, aynı şirketlerle tekrar tekrar senkronizasyonu önlemek amacıyla hangi şirketlerin yakın zamanda senkronize edildiğini izler.",
   "834fa291": "Müşteri oturum açmaya yönlendirilmeden önce yüklenmekte olan hedef sayfayı korur.",
   "83c00fbc": "Web sitesinin davranışını ve kullanımını izlemek için benzersiz bir cihaz kimliğini saklamak amacıyla kullanılır",
+  "842a162f": "Sitenin kendi sunucusunun onay tercihinizi yenilediğini belirtir; böylece çerez başlığı bunu her sayfada yeniden kaydetmez.",
   "847b8b07": "Bu çerez, AdCalls JavaScript yüklenir yüklenmez ayarlanır. Çerez, ziyaretçinin yönlendireninin kaybolmaması için onu mümkün olduğunca hızlı saklamak amacıyla kullanılır. JavaScript yürütülür yürütülmez bu çerez hemen silinir.",
   "853c6d38": "Son ziyaretinizin zamanını saklar.",
   "8542fa26": "BlueConic'e gönderilen ancak henüz geri dönmemiş istekleri saklamak için kullanılır. Bir sonraki sayfa görüntülemesinde, BCRevision hala değer içeriyorsa, veri kaybını önlemek için bu istekler tekrar gönderilir. Bu bilgi artık localStorage'da saklanır; bu başarısız olduğunda, çerez çözümü yedek olarak kullanılır.",
