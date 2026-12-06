@@ -1335,10 +1335,192 @@
         "purpose": "Keeps a first-party copy of the Google Analytics browser ID"
       },
       {
-        "name": "_bx_click_*",
+        "name": "_bx_click_gclid",
         "category": "marketing",
         "provider": "Beexy Identity",
         "duration": "90 days",
+        "purpose": "Stores the ad click that brought you here, so a later purchase or sign-up can be credited to the ad"
+      },
+      {
+        "name": "_bx_click_gbraid",
+        "category": "marketing",
+        "provider": "Beexy Identity",
+        "duration": "90 days",
+        "purpose": "Stores the ad click that brought you here, so a later purchase or sign-up can be credited to the ad"
+      },
+      {
+        "name": "_bx_click_wbraid",
+        "category": "marketing",
+        "provider": "Beexy Identity",
+        "duration": "90 days",
+        "purpose": "Stores the ad click that brought you here, so a later purchase or sign-up can be credited to the ad"
+      },
+      {
+        "name": "_bx_click_fbclid",
+        "category": "marketing",
+        "provider": "Beexy Identity",
+        "duration": "90 days",
+        "purpose": "Stores the ad click that brought you here, so a later purchase or sign-up can be credited to the ad"
+      },
+      {
+        "name": "_bx_click_msclkid",
+        "category": "marketing",
+        "provider": "Beexy Identity",
+        "duration": "90 days",
+        "purpose": "Stores the ad click that brought you here, so a later purchase or sign-up can be credited to the ad"
+      },
+      {
+        "name": "_bx_click_li_fat_id",
+        "category": "marketing",
+        "provider": "Beexy Identity",
+        "duration": "30 days",
+        "purpose": "Stores the ad click that brought you here, so a later purchase or sign-up can be credited to the ad"
+      },
+      {
+        "name": "_bx_click_ttclid",
+        "category": "marketing",
+        "provider": "Beexy Identity",
+        "duration": "30 days",
+        "purpose": "Stores the ad click that brought you here, so a later purchase or sign-up can be credited to the ad"
+      },
+      {
+        "name": "_bx_click_rdt_cid",
+        "category": "marketing",
+        "provider": "Beexy Identity",
+        "duration": "90 days",
+        "purpose": "Stores the ad click that brought you here, so a later purchase or sign-up can be credited to the ad"
+      },
+      {
+        "name": "_bx_click_epik",
+        "category": "marketing",
+        "provider": "Beexy Identity",
+        "duration": "365 days",
+        "purpose": "Stores the ad click that brought you here, so a later purchase or sign-up can be credited to the ad"
+      },
+      {
+        "name": "_bx_click_twclid",
+        "category": "marketing",
+        "provider": "Beexy Identity",
+        "duration": "390 days",
+        "purpose": "Stores the ad click that brought you here, so a later purchase or sign-up can be credited to the ad"
+      },
+      {
+        "name": "_bx_click_dclid",
+        "category": "marketing",
+        "provider": "Beexy Identity",
+        "duration": "90 days",
+        "purpose": "Stores the ad click that brought you here, so a later purchase or sign-up can be credited to the ad"
+      },
+      {
+        "name": "_bx_click_gclsrc",
+        "category": "marketing",
+        "provider": "Beexy Identity",
+        "duration": "90 days",
+        "purpose": "Stores the ad click that brought you here, so a later purchase or sign-up can be credited to the ad"
+      },
+      {
+        "name": "_bx_click_gad_source",
+        "category": "marketing",
+        "provider": "Beexy Identity",
+        "duration": "90 days",
+        "purpose": "Stores the ad click that brought you here, so a later purchase or sign-up can be credited to the ad"
+      },
+      {
+        "name": "_bx_click_awc",
+        "category": "marketing",
+        "provider": "Beexy Identity",
+        "duration": "90 days",
+        "purpose": "Stores the ad click that brought you here, so a later purchase or sign-up can be credited to the ad"
+      },
+      {
+        "name": "_bx_click_irclickid",
+        "category": "marketing",
+        "provider": "Beexy Identity",
+        "duration": "30 days",
+        "purpose": "Stores the ad click that brought you here, so a later purchase or sign-up can be credited to the ad"
+      },
+      {
+        "name": "_bx_click_srsltid",
+        "category": "marketing",
+        "provider": "Beexy Identity",
+        "duration": "90 days",
+        "purpose": "Stores the ad click that brought you here, so a later purchase or sign-up can be credited to the ad"
+      },
+      {
+        "name": "_bx_click_sccid",
+        "category": "marketing",
+        "provider": "Beexy Identity",
+        "duration": "28 days",
+        "purpose": "Stores the ad click that brought you here, so a later purchase or sign-up can be credited to the ad"
+      },
+      {
+        "name": "_bx_click_gad_campaignid",
+        "category": "marketing",
+        "provider": "Beexy Identity",
+        "duration": "90 days",
+        "purpose": "Stores the ad click that brought you here, so a later purchase or sign-up can be credited to the ad"
+      },
+      {
+        "name": "_bx_click_cjevent",
+        "category": "marketing",
+        "provider": "Beexy Identity",
+        "duration": "396 days",
+        "purpose": "Stores the ad click that brought you here, so a later purchase or sign-up can be credited to the ad"
+      },
+      {
+        "name": "_bx_click_tduid",
+        "category": "marketing",
+        "provider": "Beexy Identity",
+        "duration": "365 days",
+        "purpose": "Stores the ad click that brought you here, so a later purchase or sign-up can be credited to the ad"
+      },
+      {
+        "name": "_bx_click_ps_xid",
+        "category": "marketing",
+        "provider": "Beexy Identity",
+        "duration": "90 days",
+        "purpose": "Stores the ad click that brought you here, so a later purchase or sign-up can be credited to the ad"
+      },
+      {
+        "name": "_bx_click_fpr",
+        "category": "marketing",
+        "provider": "Beexy Identity",
+        "duration": "90 days",
+        "purpose": "Stores the ad click that brought you here, so a later purchase or sign-up can be credited to the ad"
+      },
+      {
+        "name": "_bx_click_sscid",
+        "category": "marketing",
+        "provider": "Beexy Identity",
+        "duration": "90 days",
+        "purpose": "Stores the ad click that brought you here, so a later purchase or sign-up can be credited to the ad"
+      },
+      {
+        "name": "_bx_click_obclid",
+        "category": "marketing",
+        "provider": "Beexy Identity",
+        "duration": "90 days",
+        "purpose": "Stores the ad click that brought you here, so a later purchase or sign-up can be credited to the ad"
+      },
+      {
+        "name": "_bx_click_tblci",
+        "category": "marketing",
+        "provider": "Beexy Identity",
+        "duration": "30 days",
+        "purpose": "Stores the ad click that brought you here, so a later purchase or sign-up can be credited to the ad"
+      },
+      {
+        "name": "_bx_click_yclid",
+        "category": "marketing",
+        "provider": "Beexy Identity",
+        "duration": "21 days",
+        "purpose": "Stores the ad click that brought you here, so a later purchase or sign-up can be credited to the ad"
+      },
+      {
+        "name": "_bx_click_oppref",
+        "category": "marketing",
+        "provider": "Beexy Identity",
+        "duration": "30 days",
         "purpose": "Stores the ad click that brought you here, so a later purchase or sign-up can be credited to the ad"
       },
       {
@@ -1410,13 +1592,6 @@
         "provider": "Google",
         "duration": "90 days",
         "purpose": "Stores click information for Google Ads"
-      },
-      {
-        "name": "__oppref",
-        "category": "marketing",
-        "provider": "OpenAI",
-        "duration": "30 days",
-        "purpose": "Stores the ChatGPT ad click reference for conversion attribution"
       },
       {
         "name": "_bx_reload_ref",
