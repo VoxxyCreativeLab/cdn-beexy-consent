@@ -23,7 +23,7 @@
        reach 2.x (a literal @v1 tag is an immutable pin, not a floating
        alias). See CLAUDE.md Rule 11 and LESSONS.md (2026-05-29 incident;
        2026-09-18 immutable-pin correction). */
-    var BANNER_VERSION = '1.16.0';
+    var BANNER_VERSION = '1.16.1';
 
     /* Banner-owned cookie name. Single source of truth so the
        start-up upgrade, cfg, AUTO_NECESSARY_COOKIES, and the
@@ -802,6 +802,7 @@
     var GEO_ENDPOINT_URL = 'https://beexy-geo.voxxycreativelab.workers.dev';
     var GEO_COOKIE_NAME = 'beexy_geo';
     var GEO_COOKIE_EXPIRY = 30; // days (before consent; synced to consent expiry after)
+    var GEO_TIMEOUT_MS = 3000; // 1.16.1: the region lookup's time limit, counted from the start of the request
 
     /* Region cookie helpers (backlog 70).
        Built per: docs/superpowers/plans/2026-11-10-region-cookie-build.md
@@ -977,6 +978,20 @@
        Priority: window.beexyConsentRegion > beexy_geo cookie > geo endpoint > 'unknown'
        ═══════════════════════════════════════════════ */
 
+    /* 1.16.1: the region lookup reports back exactly once, whichever comes
+       first: the answer, the failure or the time limit. Runs fn only the first
+       time; returns true when it ran.
+       Built per: docs/superpowers/plans/2026-12-07-consent-1.16.1-build.md */
+    function settleOnce(fn) {
+        var done = false;
+        return function (value) {
+            if (done) return false;
+            done = true;
+            fn(value);
+            return true;
+        };
+    }
+
     function resolveRegion(callback) {
         // 1. Explicit region set (GTM template or manual)
         if (window.beexyConsentRegion) {
@@ -994,24 +1009,44 @@
             return;
         }
 
-        // 3. Fetch from geo endpoint
-        fetch(GEO_ENDPOINT_URL)
+        // 3. Fetch from geo endpoint, at most GEO_TIMEOUT_MS (1.16.1). The region
+        //    cookie is written before the report, as before 1.16.1, so the
+        //    start-up's own longer write of it comes last. A late answer is
+        //    ignored: no cookie, and the next page asks again. The answer and the
+        //    failure are the two parts of one step, so an error in the start-up
+        //    is neither swallowed nor taken for a failed lookup. A cookie write
+        //    that throws still lets the banner start (code review 2026-12-07).
+        var finish = settleOnce(function (region) {
+            cfg.region = region;
+            try {
+                if (region !== 'unknown') {
+                    setCookie(GEO_COOKIE_NAME, region, GEO_COOKIE_EXPIRY);
+                }
+            } finally {
+                callback();
+            }
+        });
+        var controller = (typeof AbortController === 'function') ? new AbortController() : null;
+        var timer = setTimeout(function () {
+            if (finish('unknown')) {
+                if (controller) controller.abort();
+                console.warn('[Beexy Consent] Geo detection took longer than ' + (GEO_TIMEOUT_MS / 1000) + ' s, defaulting to opt-in');
+            }
+        }, GEO_TIMEOUT_MS);
+        var request = controller ? fetch(GEO_ENDPOINT_URL, { signal: controller.signal }) : fetch(GEO_ENDPOINT_URL);
+        request
             .then(function (response) {
                 if (!response.ok) throw new Error('HTTP ' + response.status);
                 return response.json();
             })
             .then(function (data) {
-                var region = (data && data.region) ? data.region : 'unknown';
-                cfg.region = region;
-                if (region !== 'unknown') {
-                    setCookie(GEO_COOKIE_NAME, region, GEO_COOKIE_EXPIRY);
+                clearTimeout(timer);
+                finish((data && data.region) ? data.region : 'unknown');
+            }, function (err) {
+                clearTimeout(timer);
+                if (finish('unknown')) {
+                    console.warn('[Beexy Consent] Geo detection failed:', err.message, ', defaulting to opt-in');
                 }
-                callback();
-            })
-            .catch(function (err) {
-                console.warn('[Beexy Consent] Geo detection failed:', err.message, ', defaulting to opt-in');
-                cfg.region = 'unknown';
-                callback();
             });
     }
 
