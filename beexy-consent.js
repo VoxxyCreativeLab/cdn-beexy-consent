@@ -23,7 +23,7 @@
        reach 2.x (a literal @v1 tag is an immutable pin, not a floating
        alias). See CLAUDE.md Rule 11 and LESSONS.md (2026-05-29 incident;
        2026-09-18 immutable-pin correction). */
-    var BANNER_VERSION = '1.16.1';
+    var BANNER_VERSION = '1.17.0';
 
     /* Banner-owned cookie name. Single source of truth so the
        start-up upgrade, cfg, AUTO_NECESSARY_COOKIES, and the
@@ -52,6 +52,10 @@
        window.beexyConsentWidgetLogoUrl   = '';           // override widget logo (URL to image)
        window.beexyConsentWidgetBgColor   = '#0b4650';   // widget background color
        window.beexyConsentWidgetContentColor = '#e6ff2b'; // widget icon & border color
+       window.beexyConsentWidgetColorMode = 'buttons';   // widget colors: 'buttons' | 'banner' | 'manual' (1.17.0; unset = the two widget colors, as before)
+       window.beexyConsentKnobColor       = 'background'; // "on" switch knob: 'background' (unset = the Button text color; Outline buttons: the Background color)
+       window.beexyConsentOverlayColor    = 'text';      // blur layer: 'text' | 'background' (unset = the Primary color)
+       window.beexyConsentButtonTextUppercase = true;    // button texts in capitals (unset = as written)
        window.beexyConsentAgencyLogoUrl   = '';           // agency badge logo (replaces Voxxy badge)
        window.beexyConsentAgencyUrl       = '';           // agency website URL (replaces Voxxy URL)
        ═══════════════════════════════════════════════ */
@@ -559,6 +563,13 @@
         widgetLogoUrl: cleanUrl(window.beexyConsentWidgetLogoUrl),
         widgetBgColor: window.beexyConsentWidgetBgColor || '#0b4650',
         widgetContentColor: window.beexyConsentWidgetContentColor || '#e6ff2b',
+        /* Banner design choices (1.17.0). Raw values: the helpers treat a
+           missing or unknown value as today's look. Built per:
+           docs/superpowers/plans/2026-12-09-banner-design-choices-build.md */
+        widgetColorMode: window.beexyConsentWidgetColorMode,
+        knobColor: window.beexyConsentKnobColor,
+        overlayColor: window.beexyConsentOverlayColor,
+        buttonTextUppercase: window.beexyConsentButtonTextUppercase === true,
         agencyLogoUrl: cleanUrl(window.beexyConsentAgencyLogoUrl),
         agencyUrl: cleanUrl(window.beexyConsentAgencyUrl),
         badgeLogoUrl: cleanUrl(window.beexyConsentBadgeLogoUrl)
@@ -1547,14 +1558,39 @@
        COLOR HELPERS
        ═══════════════════════════════════════════════ */
 
+    /* Three-digit colors (#abc) read as #aabbcc, the way browsers read them; the
+       template accepts both forms (1.17.0). Logic-identical companion in
+       test/unit/hexToRgb.fixture.js; keep the two in sync. Built per:
+       docs/superpowers/plans/2026-12-09-banner-design-choices-build.md */
     function hexToRgb(hex) {
         hex = hex.replace('#', '');
+        if (hex.length === 3) hex = hex.charAt(0) + hex.charAt(0) + hex.charAt(1) + hex.charAt(1) + hex.charAt(2) + hex.charAt(2);
         var num = parseInt(hex, 16);
         return [(num >> 16) & 255, (num >> 8) & 255, num & 255];
     }
 
     function getLuma(rgb) {
         return (rgb[0] * 0.2126 + rgb[1] * 0.7152 + rgb[2] * 0.0722) / 255;
+    }
+
+    /* Banner design choices (1.17.0): the widget colors, the "on" knob color
+       and the blur layer color for each template choice. A missing or unknown
+       choice gives today's look. Logic-identical companion in
+       test/unit/designChoices.fixture.js; keep the two in sync. Built per:
+       docs/superpowers/plans/2026-12-09-banner-design-choices-build.md */
+    function widgetColorPair(mode, c) {
+        if (mode === 'buttons') return [c.primary, c.btnText];
+        if (mode === 'banner') return [c.bg, c.text];
+        return [c.widgetBg, c.widgetContent];
+    }
+
+    function knobOnColor(choice, bg) {
+        return choice === 'background' ? bg : '';
+    }
+
+    function overlayTint(choice, pRgb, tRgb, bRgb) {
+        var c = choice === 'text' ? tRgb : choice === 'background' ? bRgb : pRgb;
+        return 'rgba(' + c[0] + ',' + c[1] + ',' + c[2] + ',0.4)';
     }
 
     /* ═══════════════════════════════════════════════
@@ -3189,6 +3225,13 @@
         var btnOutline = cfg.buttonTextColor !== 'auto' ? cfg.buttonTextColor : cfg.primaryColor;
         var oRgb = hexToRgb(btnOutline);
         function oRgba(o) { return 'rgba(' + oRgb[0] + ',' + oRgb[1] + ',' + oRgb[2] + ',' + o + ')'; }
+        /* Widget colors and the "on" knob per template choice (1.17.0). Built per:
+           docs/superpowers/plans/2026-12-09-banner-design-choices-build.md */
+        var widgetPair = widgetColorPair(cfg.widgetColorMode, {
+            primary: cfg.primaryColor, bg: cfg.bgColor, text: cfg.textColor, btnText: btnText,
+            widgetBg: cfg.widgetBgColor, widgetContent: cfg.widgetContentColor
+        });
+        var knobOn = knobOnColor(cfg.knobColor, cfg.bgColor);
         var primaryDark = 'rgb(' +
             Math.max(0, Math.round(pRgb[0] * 0.82)) + ',' +
             Math.max(0, Math.round(pRgb[1] * 0.82)) + ',' +
@@ -3338,8 +3381,8 @@
                 '--beexy-consent-radius-inner: ' + radii[1] + ';' +
                 '--beexy-consent-radius-sm: ' + radii[2] + ';' +
                 '--beexy-consent-font: ' + fontFamily + ';' +
-                '--beexy-consent-widget-bg: ' + cfg.widgetBgColor + ';' +
-                '--beexy-consent-widget-content: ' + cfg.widgetContentColor + ';' +
+                '--beexy-consent-widget-bg: ' + widgetPair[0] + ';' +
+                '--beexy-consent-widget-content: ' + widgetPair[1] + ';' +
                 /* Desktop banner density tokens (BACKLOG #14, v1.3.0).
                    Defaults = spacious so pre-v1.3.0 visuals are preserved.
                    JS applies compact / standard overrides via setProperty
@@ -3406,7 +3449,7 @@
                 'position: fixed;' +
                 'top: 0; left: 0;' +
                 'width: 100%; height: 100%;' +
-                'background: ' + pRgba(0.4) + ' !important;' +
+                'background: ' + overlayTint(cfg.overlayColor, pRgb, tRgb, bRgb) + ' !important;' +
                 '-webkit-backdrop-filter: blur(4px);' +
                 'backdrop-filter: blur(4px);' +
                 'z-index: 2147483646;' +
@@ -3749,6 +3792,7 @@
                 ? '.beexy-consent-toggle.beexy-consent-active::after { background: var(--beexy-consent-bg); }'
                 : ''
             ) +
+            (knobOn ? '.beexy-consent-toggle.beexy-consent-active::after { background: ' + knobOn + '; }' : '') +
             '.beexy-consent-toggle.beexy-consent-disabled {' +
                 'opacity: 0.4;' +
                 'cursor: not-allowed;' +
@@ -3917,7 +3961,7 @@
                         'border-color: ' + bd + ' !important;' +
                         'border-style: solid !important;' +
                         'border-width: var(--beexy-consent-border-width) !important;' +
-                        'text-transform: none !important;' +
+                        'text-transform: ' + (cfg.buttonTextUppercase ? 'uppercase' : 'none') + ' !important;' +
                     '}' +
                     '.beexy-consent-btn:hover {' +
                         'background: ' + bgH + ' !important;' +
@@ -4088,6 +4132,7 @@
                 'cursor: pointer;' +
                 'font-family: var(--beexy-consent-font);' +
                 'line-height: 1.4;' +
+                (cfg.buttonTextUppercase ? 'text-transform: uppercase !important;' : '') +
             '}' +
             '.beexy-consent-dnsmpi-btn:hover { opacity: 1; }' +
 
