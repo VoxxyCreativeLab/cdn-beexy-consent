@@ -1,8 +1,8 @@
 {
   "_license": "Copyright (c) 2025-2026 Voxxy Creative Lab Limited. All rights reserved. Proprietary and confidential. Unauthorized copying, modification, or use is strictly prohibited.",
   "banner": {
-    "title": "Folosim cookie-uri pentru a alimenta creativitatea",
-    "description": "Folosim cookie-uri pentru personalizarea conținutului și a reclamelor, pentru a oferi funcții de social media și pentru a analiza traficul. De asemenea, partajăm informații despre utilizarea site-ului cu partenerii noștri de social media, publicitate și analiză, care le pot combina cu alte informații pe care le-ați furnizat sau pe care le-au colectat din utilizarea serviciilor lor."
+    "title": "Folosim cookie-uri",
+    "description": "Unele cookie-uri sunt necesare pentru ca acest site să funcționeze. Dumneavoastră decideți dacă putem folosi și cookie-uri pentru preferințe, statistici și marketing. Acestea pot colecta date cu caracter personal, cum ar fi un ID al browserului dumneavoastră și paginile pe care le vizitați. În secțiunea Detalii puteți vedea cookie-urile găsite pe acest site și, acolo unde este cunoscut, furnizorul lor. Vă puteți schimba alegerea oricând, cu butonul din colțul de jos al paginii."
   },
   "tabs": {
     "consent": "Consimțământ",
@@ -19,7 +19,7 @@
   },
   "about": {
     "title": "Despre cookie-uri",
-    "description": "Cookie-urile sunt fișiere text mici pe care site-urile le pot folosi pentru a face experiența utilizatorului mai eficientă. Legea prevede că putem stoca cookie-uri pe dispozitivul dvs. dacă sunt strict necesare pentru funcționarea acestui site. Pentru toate celelalte tipuri de cookie-uri avem nevoie de consimțământul dvs.",
+    "description": "Cookie-urile sunt fișiere text mici pe care un site le stochează în browserul dumneavoastră. Cookie-urile de care site-ul are nevoie pentru a funcționa sunt întotdeauna active. Pentru toate celelalte cookie-uri, dumneavoastră alegeți dacă le putem folosi și vă puteți schimba alegerea oricând.",
     "privacyLink": "Pentru mai multe informații, consultați {link} noastră.",
     "privacyLinkText": "Politica de confidențialitate",
     "controllerText": "{controller} este operatorul de date responsabil pentru prelucrarea datelor dvs. personale.",
@@ -29,19 +29,19 @@
   "categories": {
     "necessary": {
       "name": "Necesare",
-      "description": "Cookie-urile necesare ajută la utilizarea site-ului prin activarea funcțiilor de bază, cum ar fi navigarea pe pagini și accesul la zonele securizate. Site-ul nu poate funcționa corect fără aceste cookie-uri."
+      "description": "Necesare pentru funcționarea site-ului, de exemplu pentru a reține alegerea dumneavoastră privind cookie-urile. Sunt întotdeauna active."
     },
     "preferences": {
       "name": "Preferințe",
-      "description": "Cookie-urile de preferințe permit site-ului să rețină informații care schimbă modul în care se comportă sau arată site-ul, cum ar fi limba preferată sau regiunea în care vă aflați."
+      "description": "Rețin alegerile pe care le faceți pe site, cum ar fi limba sau regiunea, ca să nu trebuiască să le faceți din nou."
     },
     "analytics": {
       "name": "Statistice",
-      "description": "Cookie-urile statistice ajută proprietarii de site-uri să înțeleagă cum interacționează vizitatorii cu site-urile, colectând și raportând informații în mod anonim."
+      "description": "Ne ajută să vedem cum folosesc vizitatorii site-ul, de exemplu ce pagini sunt vizualizate și cât timp. Pot folosi un ID care vă recunoaște browserul la vizitele ulterioare."
     },
     "marketing": {
       "name": "Marketing",
-      "description": "Cookie-urile de marketing sunt utilizate pentru a urmări vizitatorii pe diferite site-uri. Scopul este de a afișa reclame relevante și atractive pentru utilizatorul individual, fiind astfel mai valoroase pentru editori și agenții de publicitate terți."
+      "description": "Sunt folosite pentru a măsura rezultatele reclamelor și pentru a vă afișa reclame relevante, pe acest site și pe altele. Pot folosi un ID care vă recunoaște browserul pe diferite site-uri."
     }
   },
   "closeButton": {

@@ -1,8 +1,8 @@
 {
   "_license": "Copyright (c) 2025-2026 Voxxy Creative Lab Limited. All rights reserved. Proprietary and confidential. Unauthorized copying, modification, or use is strictly prohibited.",
   "banner": {
-    "title": "Vi bruger cookies til at fremme kreativitet",
-    "description": "Vi bruger cookies til at tilpasse indhold og annoncer, til at tilbyde funktioner på sociale medier og til at analysere vores trafik. Vi deler også oplysninger om din brug af vores website med vores partnere inden for sociale medier, annoncering og analyse, som kan kombinere dem med andre oplysninger, du har givet dem, eller som de har indsamlet fra din brug af deres tjenester."
+    "title": "Vi bruger cookies",
+    "description": "Nogle cookies er nødvendige for, at denne hjemmeside fungerer. Du bestemmer, om vi også må bruge cookies til præferencer, statistik og marketing. De kan indsamle personoplysninger, for eksempel et ID for din browser og de sider, du besøger. Under Detaljer kan du se de cookies, der er fundet på denne hjemmeside, og deres udbyder, hvor den er kendt. Du kan til enhver tid ændre dit valg med knappen i nederste hjørne af siden."
   },
   "tabs": {
     "consent": "Samtykke",
@@ -19,7 +19,7 @@
   },
   "about": {
     "title": "Om cookies",
-    "description": "Cookies er små tekstfiler, der kan bruges af websites til at gøre brugeroplevelsen mere effektiv. Loven siger, at vi kan gemme cookies på din enhed, hvis de er strengt nødvendige for driften af dette website. For alle andre typer cookies har vi brug for dit samtykke.",
+    "description": "Cookies er små tekstfiler, som en hjemmeside gemmer i din browser. Cookies, som hjemmesiden har brug for for at fungere, er altid slået til. For alle andre cookies vælger du, om vi må bruge dem, og du kan til enhver tid ændre dit valg.",
     "privacyLink": "Se vores {link} for mere information.",
     "privacyLinkText": "Privatlivspolitik",
     "controllerText": "{controller} er dataansvarlig for behandlingen af dine personoplysninger.",
@@ -29,19 +29,19 @@
   "categories": {
     "necessary": {
       "name": "Nødvendige",
-      "description": "Nødvendige cookies hjælper med at gøre en hjemmeside brugbar ved at aktivere grundlæggende funktioner som sidenavigation og adgang til sikre områder. Hjemmesiden kan ikke fungere korrekt uden disse cookies."
+      "description": "Nødvendige for, at hjemmesiden fungerer, for eksempel for at huske dit cookievalg. De er altid slået til."
     },
     "preferences": {
       "name": "Præferencer",
-      "description": "Præferencecookies gør det muligt for en hjemmeside at huske oplysninger, der ændrer hjemmesidens adfærd eller udseende, som dit foretrukne sprog eller den region, du befinder dig i."
+      "description": "De husker valg, du træffer på hjemmesiden, for eksempel dit sprog eller din region, så du ikke behøver at træffe dem igen."
     },
     "analytics": {
       "name": "Statistik",
-      "description": "Statistikcookies hjælper hjemmesideejere med at forstå, hvordan besøgende bruger hjemmesider, ved at indsamle og rapportere oplysninger anonymt."
+      "description": "De hjælper os med at se, hvordan besøgende bruger hjemmesiden, for eksempel hvilke sider der bliver vist, og hvor længe. De kan bruge et ID, der identificerer din browser ved senere besøg."
     },
     "marketing": {
       "name": "Marketing",
-      "description": "Marketingcookies bruges til at spore besøgende på tværs af hjemmesider. Hensigten er at vise annoncer, der er relevante og engagerende for den enkelte bruger og dermed mere værdifulde for udgivere og tredjepartsannoncører."
+      "description": "De bruges til at måle resultaterne af annoncer og til at vise dig relevante annoncer, på denne hjemmeside og på andre. De kan bruge et ID, der identificerer din browser på tværs af hjemmesider."
     }
   },
   "closeButton": {
@@ -51,8 +51,8 @@
     "ariaLabel": "Administrer cookiepræferencer"
   },
   "aria": {
-    "toggleLabel": "{name}-cookies",
-    "toggleLabelAlwaysOn": "{name}-cookies (altid aktive)"
+    "toggleLabel": "Cookies: {name}",
+    "toggleLabelAlwaysOn": "Cookies: {name} (altid aktive)"
   },
   "cookieTable": {
     "name": "Navn",

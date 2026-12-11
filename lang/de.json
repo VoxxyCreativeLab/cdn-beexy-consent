@@ -1,8 +1,8 @@
 {
   "_license": "Copyright (c) 2025-2026 Voxxy Creative Lab Limited. All rights reserved. Proprietary and confidential. Unauthorized copying, modification, or use is strictly prohibited.",
   "banner": {
-    "title": "Wir verwenden Cookies, um Kreativität zu fördern",
-    "description": "Wir verwenden Cookies, um Inhalte und Anzeigen zu personalisieren, Funktionen für soziale Medien anbieten zu können und die Zugriffe auf unsere Website zu analysieren. Außerdem geben wir Informationen zu Ihrer Verwendung unserer Website an unsere Partner für soziale Medien, Werbung und Analysen weiter. Unsere Partner führen diese Informationen möglicherweise mit weiteren Daten zusammen, die Sie ihnen bereitgestellt haben oder die sie im Rahmen Ihrer Nutzung der Dienste gesammelt haben."
+    "title": "Wir verwenden Cookies",
+    "description": "Einige Cookies sind nötig, damit diese Website funktioniert. Sie entscheiden, ob wir auch Cookies für Präferenzen, Statistiken und Marketing verwenden dürfen. Diese können personenbezogene Daten erfassen, etwa eine ID Ihres Browsers und die Seiten, die Sie besuchen. Unter Details sehen Sie die auf dieser Website gefundenen Cookies und, soweit bekannt, ihren Anbieter. Sie können Ihre Auswahl jederzeit über die Schaltfläche in der unteren Ecke der Seite ändern."
   },
   "tabs": {
     "consent": "Zustimmung",
@@ -19,7 +19,7 @@
   },
   "about": {
     "title": "Über Cookies",
-    "description": "Cookies sind kleine Textdateien, die von Websites verwendet werden können, um die Benutzererfahrung effizienter zu gestalten. Laut Gesetz dürfen wir Cookies auf Ihrem Gerät speichern, wenn diese für den Betrieb dieser Website unbedingt erforderlich sind. Für alle anderen Cookie-Typen benötigen wir Ihre Einwilligung.",
+    "description": "Cookies sind kleine Textdateien, die eine Website in Ihrem Browser speichert. Cookies, die die Website zum Funktionieren braucht, sind immer aktiv. Bei allen anderen Cookies entscheiden Sie, ob wir sie verwenden dürfen, und Sie können Ihre Auswahl jederzeit ändern.",
     "privacyLink": "Weitere Informationen finden Sie in unserer {link}.",
     "privacyLinkText": "Datenschutzerklärung",
     "controllerText": "{controller} ist der für die Verarbeitung Ihrer personenbezogenen Daten Verantwortliche.",
@@ -29,19 +29,19 @@
   "categories": {
     "necessary": {
       "name": "Notwendig",
-      "description": "Notwendige Cookies helfen dabei, eine Website nutzbar zu machen, indem sie Grundfunktionen wie Seitennavigation und Zugang zu geschützten Bereichen der Website ermöglichen. Die Website kann ohne diese Cookies nicht richtig funktionieren."
+      "description": "Nötig, damit die Website funktioniert, zum Beispiel um sich Ihre Cookie-Auswahl zu merken. Diese Cookies sind immer aktiv."
     },
     "preferences": {
       "name": "Präferenzen",
-      "description": "Präferenz-Cookies ermöglichen einer Website, sich Informationen zu merken, die die Art und Weise beeinflussen, wie sich eine Website verhält oder aussieht, wie z. B. Ihre bevorzugte Sprache oder die Region, in der Sie sich befinden."
+      "description": "Diese Cookies merken sich Entscheidungen, die Sie auf der Website treffen, etwa Ihre Sprache oder Region, damit Sie diese nicht erneut treffen müssen."
     },
     "analytics": {
       "name": "Statistiken",
-      "description": "Statistik-Cookies helfen Website-Betreibern zu verstehen, wie Besucher mit Websites interagieren, indem sie anonymisiert Informationen sammeln und melden."
+      "description": "Diese Cookies helfen uns zu sehen, wie Besucher die Website nutzen, zum Beispiel welche Seiten wie lange angesehen werden. Dabei kann eine ID verwendet werden, die Ihren Browser bei späteren Besuchen identifiziert."
     },
     "marketing": {
       "name": "Marketing",
-      "description": "Marketing-Cookies werden verwendet, um Besucher über Websites hinweg zu verfolgen. Die Absicht ist, Anzeigen zu zeigen, die für den einzelnen Benutzer relevant und ansprechend sind und somit für Herausgeber und Drittanbieter wertvoller sind."
+      "description": "Diese Cookies werden verwendet, um die Ergebnisse von Werbung zu messen und Ihnen relevante Werbung zu zeigen, auf dieser Website und auf anderen. Dabei kann eine ID verwendet werden, die Ihren Browser über Websites hinweg identifiziert."
     }
   },
   "closeButton": {
@@ -51,8 +51,8 @@
     "ariaLabel": "Cookie-Einstellungen verwalten"
   },
   "aria": {
-    "toggleLabel": "{name}-Cookies",
-    "toggleLabelAlwaysOn": "{name}-Cookies (immer aktiv)"
+    "toggleLabel": "Cookies: {name}",
+    "toggleLabelAlwaysOn": "Cookies: {name} (immer aktiv)"
   },
   "cookieTable": {
     "name": "Name",

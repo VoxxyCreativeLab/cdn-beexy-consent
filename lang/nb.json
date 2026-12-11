@@ -1,8 +1,8 @@
 {
   "_license": "Copyright (c) 2025-2026 Voxxy Creative Lab Limited. All rights reserved. Proprietary and confidential. Unauthorized copying, modification, or use is strictly prohibited.",
   "banner": {
-    "title": "Vi bruker informasjonskapsler for å fremme kreativitet",
-    "description": "Vi bruker informasjonskapsler for å tilpasse innhold og annonser, for å tilby funksjoner for sosiale medier og for å analysere trafikken vår. Vi deler også informasjon om din bruk av nettstedet med partnerne våre innen sosiale medier, annonsering og analyse, som kan kombinere den med annen informasjon du har gitt dem eller som de har samlet inn fra din bruk av tjenestene deres."
+    "title": "Vi bruker informasjonskapsler",
+    "description": "Noen informasjonskapsler er nødvendige for at dette nettstedet skal fungere. Du bestemmer om vi også får bruke informasjonskapsler for innstillinger, statistikk og markedsføring. Disse kan samle inn personopplysninger, for eksempel en ID for nettleseren din og sidene du besøker. Under Detaljer kan du se informasjonskapslene som er funnet på dette nettstedet, og leverandøren der den er kjent. Du kan når som helst endre valget ditt med knappen nederst i hjørnet av siden."
   },
   "tabs": {
     "consent": "Samtykke",
@@ -19,7 +19,7 @@
   },
   "about": {
     "title": "Om informasjonskapsler",
-    "description": "Informasjonskapsler er små tekstfiler som nettsteder kan bruke for å gjøre brukeropplevelsen mer effektiv. Loven sier at vi kan lagre informasjonskapsler på enheten din dersom de er strengt nødvendige for driften av dette nettstedet. For alle andre typer informasjonskapsler trenger vi ditt samtykke.",
+    "description": "Informasjonskapsler er små tekstfiler som et nettsted lagrer i nettleseren din. Informasjonskapsler som nettstedet trenger for å fungere, er alltid slått på. For alle andre informasjonskapsler velger du om vi får bruke dem, og du kan når som helst endre valget ditt.",
     "privacyLink": "Se vår {link} for mer informasjon.",
     "privacyLinkText": "Personvernerklæring",
     "controllerText": "{controller} er behandlingsansvarlig for behandlingen av dine personopplysninger.",
@@ -29,19 +29,19 @@
   "categories": {
     "necessary": {
       "name": "Nødvendige",
-      "description": "Nødvendige informasjonskapsler bidrar til å gjøre et nettsted brukbart ved å aktivere grunnleggende funksjoner som sidenavigasjon og tilgang til sikre områder. Nettstedet kan ikke fungere ordentlig uten disse informasjonskapslene."
+      "description": "Nødvendige for at nettstedet skal fungere, for eksempel for å huske valget ditt om informasjonskapsler. De er alltid slått på."
     },
     "preferences": {
       "name": "Innstillinger",
-      "description": "Innstillingskapsler gjør det mulig for et nettsted å huske informasjon som endrer nettstedets oppførsel eller utseende, som foretrukket språk eller regionen du er i."
+      "description": "De husker valg du gjør på nettstedet, for eksempel språk eller region, slik at du ikke trenger å gjøre dem på nytt."
     },
     "analytics": {
       "name": "Statistikk",
-      "description": "Statistikk-informasjonskapsler hjelper nettstedseiere med å forstå hvordan besøkende samhandler med nettsteder ved å samle inn og rapportere informasjon anonymt."
+      "description": "De hjelper oss å se hvordan besøkende bruker nettstedet, for eksempel hvilke sider som vises og hvor lenge. De kan bruke en ID som identifiserer nettleseren din ved senere besøk."
     },
     "marketing": {
       "name": "Markedsføring",
-      "description": "Markedsføringskapsler brukes til å spore besøkende på tvers av nettsteder. Hensikten er å vise annonser som er relevante og engasjerende for den enkelte bruker, og dermed mer verdifulle for utgivere og tredjepartsannonsører."
+      "description": "De brukes til å måle resultatene av annonser og til å vise deg relevante annonser, på dette nettstedet og på andre. De kan bruke en ID som identifiserer nettleseren din på tvers av nettsteder."
     }
   },
   "closeButton": {
@@ -51,8 +51,8 @@
     "ariaLabel": "Administrer innstillinger for informasjonskapsler"
   },
   "aria": {
-    "toggleLabel": "{name}-informasjonskapsler",
-    "toggleLabelAlwaysOn": "{name}-informasjonskapsler (alltid aktive)"
+    "toggleLabel": "Informasjonskapsler: {name}",
+    "toggleLabelAlwaysOn": "Informasjonskapsler: {name} (alltid aktive)"
   },
   "cookieTable": {
     "name": "Navn",

@@ -1,8 +1,8 @@
 {
   "_license": "Copyright (c) 2025-2026 Voxxy Creative Lab Limited. All rights reserved. Proprietary and confidential. Unauthorized copying, modification, or use is strictly prohibited.",
   "banner": {
-    "title": "Vi använder cookies för att driva kreativitet",
-    "description": "Vi använder cookies för att anpassa innehåll och annonser, för att erbjuda funktioner för sociala medier och för att analysera vår trafik. Vi delar även information om din användning av vår webbplats med våra partners inom sociala medier, annonsering och analys, som kan kombinera den med annan information som du har tillhandahållit dem eller som de har samlat in från din användning av deras tjänster."
+    "title": "Vi använder cookies",
+    "description": "Vissa cookies behövs för att den här webbplatsen ska fungera. Du bestämmer om vi också får använda cookies för inställningar, statistik och marknadsföring. De kan samla in personuppgifter, till exempel ett ID för din webbläsare och sidorna du besöker. Under Detaljer ser du de cookies som hittats på den här webbplatsen och, där den är känd, deras leverantör. Du kan när som helst ändra ditt val med knappen i nedre hörnet av sidan."
   },
   "tabs": {
     "consent": "Samtycke",
@@ -19,7 +19,7 @@
   },
   "about": {
     "title": "Om cookies",
-    "description": "Cookies är små textfiler som webbplatser kan använda för att göra användarupplevelsen mer effektiv. Lagen säger att vi får lagra cookies på din enhet om de är absolut nödvändiga för att driva denna webbplats. För alla andra typer av cookies behöver vi ditt samtycke.",
+    "description": "Cookies är små textfiler som en webbplats sparar i din webbläsare. Cookies som webbplatsen behöver för att fungera är alltid aktiva. För alla andra cookies väljer du om vi får använda dem, och du kan när som helst ändra ditt val.",
     "privacyLink": "Se vår {link} för mer information.",
     "privacyLinkText": "Integritetspolicy",
     "controllerText": "{controller} är personuppgiftsansvarig för behandlingen av dina personuppgifter.",
@@ -29,19 +29,19 @@
   "categories": {
     "necessary": {
       "name": "Nödvändiga",
-      "description": "Nödvändiga cookies hjälper till att göra en webbplats användbar genom att aktivera grundläggande funktioner som sidnavigering och åtkomst till säkra områden. Webbplatsen kan inte fungera korrekt utan dessa cookies."
+      "description": "Behövs för att webbplatsen ska fungera, till exempel för att komma ihåg ditt cookieval. De är alltid aktiva."
     },
     "preferences": {
       "name": "Inställningar",
-      "description": "Inställningscookies gör det möjligt för en webbplats att komma ihåg information som ändrar hur webbplatsen beter sig eller ser ut, till exempel ditt föredragna språk eller den region du befinner dig i."
+      "description": "De kommer ihåg val du gör på webbplatsen, till exempel språk eller region, så att du inte behöver göra dem igen."
     },
     "analytics": {
       "name": "Statistik",
-      "description": "Statistikcookies hjälper webbplatsägare att förstå hur besökare interagerar med webbplatser genom att samla in och rapportera information anonymt."
+      "description": "De hjälper oss att se hur besökare använder webbplatsen, till exempel vilka sidor som visas och hur länge. De kan använda ett ID som identifierar din webbläsare vid senare besök."
     },
     "marketing": {
       "name": "Marknadsföring",
-      "description": "Marknadsföringscookies används för att spåra besökare på webbplatser. Avsikten är att visa annonser som är relevanta och engagerande för den enskilda användaren och därmed mer värdefulla för utgivare och tredjepartsannonsörer."
+      "description": "De används för att mäta resultaten av annonser och för att visa dig relevanta annonser, på den här webbplatsen och på andra. De kan använda ett ID som identifierar din webbläsare på olika webbplatser."
     }
   },
   "closeButton": {
@@ -51,8 +51,8 @@
     "ariaLabel": "Hantera cookieinställningar"
   },
   "aria": {
-    "toggleLabel": "{name}-cookies",
-    "toggleLabelAlwaysOn": "{name}-cookies (alltid aktiva)"
+    "toggleLabel": "Cookies: {name}",
+    "toggleLabelAlwaysOn": "Cookies: {name} (alltid aktiva)"
   },
   "cookieTable": {
     "name": "Namn",
@@ -114,7 +114,7 @@
     }
   },
   "unknownCookies": {
-    "title": "Okända kakor",
-    "intro": "Dessa kakor upptäcktes på sidan men deras syfte har inte klassificerats. Kontakta webbplatsens ägare om du vill ha detaljer."
+    "title": "Okända cookies",
+    "intro": "Dessa cookies upptäcktes på sidan men deras syfte har inte klassificerats. Kontakta webbplatsens ägare om du vill ha detaljer."
   }
 }

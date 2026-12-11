@@ -1,8 +1,8 @@
 {
   "_license": "Copyright (c) 2025-2026 Voxxy Creative Lab Limited. All rights reserved. Proprietary and confidential. Unauthorized copying, modification, or use is strictly prohibited.",
   "banner": {
-    "title": "Používame cookies na podporu kreativity",
-    "description": "Používame cookies na personalizáciu obsahu a reklám, na poskytovanie funkcií sociálnych médií a na analýzu návštevnosti. Informácie o vašom používaní našich stránok zdieľame s partnermi pre sociálne médiá, reklamu a analytiku, ktorí ich môžu kombinovať s ďalšími informáciami, ktoré ste im poskytli alebo ktoré získali z vášho používania ich služieb."
+    "title": "Používame cookies",
+    "description": "Niektoré cookies sú nevyhnutné na fungovanie tejto stránky. Vy rozhodujete, či smieme používať aj cookies na preferencie, štatistiku a marketing. Tie môžu zbierať osobné údaje, napríklad identifikátor vášho prehliadača a stránky, ktoré navštevujete. V časti Podrobnosti nájdete cookies zistené na tejto stránke a, ak je známy, ich poskytovateľa. Svoju voľbu môžete kedykoľvek zmeniť tlačidlom v dolnom rohu stránky."
   },
   "tabs": {
     "consent": "Súhlas",
@@ -19,7 +19,7 @@
   },
   "about": {
     "title": "O cookies",
-    "description": "Cookies sú malé textové súbory, ktoré môžu webové stránky používať na zefektívnenie používateľského zážitku. Zákon stanovuje, že na vašom zariadení môžeme ukladať cookies, ak sú nevyhnutne potrebné na prevádzku tejto stránky. Pre všetky ostatné typy cookies potrebujeme váš súhlas.",
+    "description": "Cookies sú malé textové súbory, ktoré stránka ukladá do vášho prehliadača. Cookies, ktoré stránka potrebuje na svoje fungovanie, sú vždy zapnuté. Pri všetkých ostatných cookies rozhodujete vy, či ich smieme používať, a svoju voľbu môžete kedykoľvek zmeniť.",
     "privacyLink": "Ďalšie informácie nájdete v našich {link}.",
     "privacyLinkText": "Zásadách ochrany osobných údajov",
     "controllerText": "{controller} je prevádzkovateľom údajov zodpovedným za spracovanie vašich osobných údajov.",
@@ -29,19 +29,19 @@
   "categories": {
     "necessary": {
       "name": "Nevyhnutné",
-      "description": "Nevyhnutné cookies pomáhajú sprístupniť webovú stránku umožnením základných funkcií, ako je navigácia a prístup k zabezpečeným oblastiam. Webová stránka nemôže správne fungovať bez týchto cookies."
+      "description": "Nevyhnutné na fungovanie stránky, napríklad na zapamätanie vašej voľby týkajúcej sa cookies. Sú vždy zapnuté."
     },
     "preferences": {
       "name": "Preferencie",
-      "description": "Cookies preferencií umožňujú webovej stránke zapamätať si informácie, ktoré menia správanie alebo vzhľad stránky, ako je váš preferovaný jazyk alebo oblasť."
+      "description": "Pamätajú si voľby, ktoré na stránke urobíte, napríklad jazyk alebo región, aby ste ich nemuseli robiť znova."
     },
     "analytics": {
       "name": "Štatistické",
-      "description": "Štatistické cookies pomáhajú vlastníkom webových stránok porozumieť, ako návštevníci používajú stránky, anonymným zberom a vyhodnocovaním informácií."
+      "description": "Pomáhajú nám zistiť, ako návštevníci stránku používajú, napríklad ktoré stránky si prezerajú a ako dlho. Môžu používať identifikátor, ktorý rozpozná váš prehliadač pri ďalších návštevách."
     },
     "marketing": {
       "name": "Marketingové",
-      "description": "Marketingové cookies sa používajú na sledovanie návštevníkov na webových stránkach. Účelom je zobrazovanie reklám, ktoré sú pre jednotlivých používateľov relevantné a zaujímavé, a tým hodnotnejšie pre vydavateľov a inzerentov tretích strán."
+      "description": "Slúžia na meranie výsledkov reklám a na zobrazovanie relevantných reklám pre vás, na tejto stránke aj na iných. Môžu používať identifikátor, ktorý rozpozná váš prehliadač na rôznych stránkach."
     }
   },
   "closeButton": {

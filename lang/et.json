@@ -1,8 +1,8 @@
 {
   "_license": "Copyright (c) 2025-2026 Voxxy Creative Lab Limited. All rights reserved. Proprietary and confidential. Unauthorized copying, modification, or use is strictly prohibited.",
   "banner": {
-    "title": "Kasutame küpsiseid loovuse toetamiseks",
-    "description": "Kasutame küpsiseid sisu ja reklaamide isikupärastamiseks, sotsiaalmeedia funktsioonide pakkumiseks ning liikluse analüüsimiseks. Jagame teavet teie saidi kasutamise kohta ka meie sotsiaalmeedia, reklaami- ja analüüsipartneritega, kes võivad seda kombineerida muu teabega, mille olete neile esitanud või mida nad on kogunud teie teenuste kasutamise käigus."
+    "title": "Kasutame küpsiseid",
+    "description": "Mõned küpsised on vajalikud, et see veebisait töötaks. Teie otsustate, kas võime kasutada ka eelistuste, statistika ja turunduse küpsiseid. Need võivad koguda isikuandmeid, näiteks teie brauseri ID-d ja lehti, mida külastate. Jaotises Üksikasjad näete sellel veebisaidil leitud küpsiseid ja, kui see on teada, nende teenusepakkujat. Saate oma valikut igal ajal muuta lehe alanurgas oleva nupuga."
   },
   "tabs": {
     "consent": "Nõusolek",
@@ -19,7 +19,7 @@
   },
   "about": {
     "title": "Küpsiste teave",
-    "description": "Küpsised on väikesed tekstifailid, mida veebisaidid saavad kasutada kasutajakogemuse tõhusamaks muutmiseks. Seadus ütleb, et võime teie seadmesse salvestada küpsiseid, mis on selle saidi toimimiseks hädavajalikud. Kõigi teiste küpsisetüüpide jaoks vajame teie nõusolekut.",
+    "description": "Küpsised on väikesed tekstifailid, mille veebisait salvestab teie brauserisse. Küpsised, mida veebisait toimimiseks vajab, on alati sisse lülitatud. Kõigi teiste küpsiste puhul otsustate teie, kas võime neid kasutada, ja saate oma valikut igal ajal muuta.",
     "privacyLink": "Lisateabe saamiseks tutvuge meie {link}.",
     "privacyLinkText": "Privaatsuspoliitikaga",
     "controllerText": "{controller} on teie isikuandmete töötlemise eest vastutav töötleja.",
@@ -29,19 +29,19 @@
   "categories": {
     "necessary": {
       "name": "Vajalikud",
-      "description": "Vajalikud küpsised aitavad muuta veebisaiti kasutatavaks, võimaldades põhifunktsioone nagu lehekülgede navigeerimine ja juurdepääs turvalistele aladele. Veebisait ei saa ilma nende küpsisteta korralikult toimida."
+      "description": "Vajalikud veebisaidi toimimiseks, näiteks teie küpsisevaliku meelespidamiseks. Need on alati sisse lülitatud."
     },
     "preferences": {
       "name": "Eelistused",
-      "description": "Eelistuste küpsised võimaldavad veebisaidil meeles pidada teavet, mis muudab veebisaidi käitumist või välimust, näiteks teie eelistatud keelt või piirkonda."
+      "description": "Need jätavad meelde valikud, mida te veebisaidil teete, näiteks teie keele või piirkonna, et te ei peaks neid uuesti tegema."
     },
     "analytics": {
       "name": "Statistika",
-      "description": "Statistikaküpsised aitavad veebisaidi omanikel mõista, kuidas külastajad veebisaitidega suhtlevad, kogudes ja edastades teavet anonüümselt."
+      "description": "Need aitavad meil näha, kuidas külastajad veebisaiti kasutavad, näiteks milliseid lehti vaadatakse ja kui kaua. Need võivad kasutada ID-d, mis tuvastab teie brauseri hilisematel külastustel."
     },
     "marketing": {
       "name": "Turundus",
-      "description": "Turundusküpsiseid kasutatakse külastajate jälgimiseks veebisaitidel. Eesmärk on kuvada reklaame, mis on asjakohased ja kaasahaaravad üksikkasutaja jaoks ning seetõttu väärtuslikumad kirjastajatele ja kolmandate osapoolte reklaamijatele."
+      "description": "Kasutatakse reklaamide tulemuste mõõtmiseks ja teile asjakohaste reklaamide näitamiseks, sellel veebisaidil ja teistel. Need võivad kasutada ID-d, mis tuvastab teie brauseri eri veebisaitidel."
     }
   },
   "closeButton": {
@@ -51,8 +51,8 @@
     "ariaLabel": "Halda küpsiste eelistusi"
   },
   "aria": {
-    "toggleLabel": "{name} küpsised",
-    "toggleLabelAlwaysOn": "{name} küpsised (alati aktiivsed)"
+    "toggleLabel": "Küpsised: {name}",
+    "toggleLabelAlwaysOn": "Küpsised: {name} (alati aktiivsed)"
   },
   "cookieTable": {
     "name": "Nimi",

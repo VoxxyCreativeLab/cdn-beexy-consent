@@ -1,8 +1,8 @@
 {
   "_license": "Copyright (c) 2025-2026 Voxxy Creative Lab Limited. All rights reserved. Proprietary and confidential. Unauthorized copying, modification, or use is strictly prohibited.",
   "banner": {
-    "title": "Piškotke uporabljamo za spodbujanje ustvarjalnosti",
-    "description": "Piškotke uporabljamo za prilagajanje vsebine in oglasov, za zagotavljanje funkcij družbenih omrežij in za analizo prometa. Podatke o uporabi naše spletne strani delimo tudi s partnerji za družbena omrežja, oglaševanje in analitiko, ki jih lahko združijo z drugimi podatki, ki ste jim jih posredovali ali ki so jih zbrali med vašo uporabo njihovih storitev."
+    "title": "Uporabljamo piškotke",
+    "description": "Nekateri piškotki so nujni za delovanje te spletne strani. Vi se odločite, ali lahko uporabljamo tudi piškotke za nastavitve, statistiko in trženje. Ti lahko zbirajo osebne podatke, na primer identifikator vašega brskalnika in strani, ki jih obiščete. V razdelku Podrobnosti lahko vidite piškotke, najdene na tej spletni strani, in, kjer je znan, njihovega ponudnika. Svojo izbiro lahko kadar koli spremenite z gumbom v spodnjem kotu strani."
   },
   "tabs": {
     "consent": "Soglasje",
@@ -19,7 +19,7 @@
   },
   "about": {
     "title": "O piškotkih",
-    "description": "Piškotki so majhne besedilne datoteke, ki jih spletne strani lahko uporabijo za učinkovitejšo uporabniško izkušnjo. Zakon določa, da lahko na vaši napravi shranjujemo piškotke, če so nujno potrebni za delovanje te spletne strani. Za vse druge vrste piškotkov potrebujemo vaše soglasje.",
+    "description": "Piškotki so majhne besedilne datoteke, ki jih spletna stran shrani v vaš brskalnik. Piškotki, ki jih spletna stran potrebuje za delovanje, so vedno vklopljeni. Za vse druge piškotke se vi odločite, ali jih lahko uporabljamo, svojo izbiro pa lahko kadar koli spremenite.",
     "privacyLink": "Več informacij najdete v naši {link}.",
     "privacyLinkText": "Politiki zasebnosti",
     "controllerText": "{controller} je upravljavec podatkov, odgovoren za obdelavo vaših osebnih podatkov.",
@@ -29,19 +29,19 @@
   "categories": {
     "necessary": {
       "name": "Nujni",
-      "description": "Nujni piškotki pomagajo narediti spletno stran uporabno z omogočanjem osnovnih funkcij, kot sta navigacija po straneh in dostop do zaščitenih območij. Spletna stran brez teh piškotkov ne more pravilno delovati."
+      "description": "Nujni za delovanje spletne strani, na primer da si zapomnijo vašo izbiro glede piškotkov. Vedno so vklopljeni."
     },
     "preferences": {
       "name": "Nastavitve",
-      "description": "Piškotki nastavitev omogočajo spletni strani, da si zapomni podatke, ki spreminjajo vedenje ali videz strani, kot sta vaš želeni jezik ali regija."
+      "description": "Zapomnijo si izbire, ki jih naredite na spletni strani, na primer jezik ali regijo, da vam jih ni treba ponoviti."
     },
     "analytics": {
       "name": "Statistični",
-      "description": "Statistični piškotki lastnikom spletnih strani pomagajo razumeti, kako obiskovalci uporabljajo spletne strani, z anonimnim zbiranjem in poročanjem podatkov."
+      "description": "Pomagajo nam videti, kako obiskovalci uporabljajo spletno stran, na primer katere strani si ogledajo in kako dolgo. Lahko uporabljajo identifikator, ki prepozna vaš brskalnik pri poznejših obiskih."
     },
     "marketing": {
       "name": "Trženjski",
-      "description": "Trženjski piškotki se uporabljajo za sledenje obiskovalcev na spletnih straneh. Namen je prikazovanje oglasov, ki so relevantni in privlačni za posameznega uporabnika ter zato bolj dragoceni za založnike in oglaševalce tretjih oseb."
+      "description": "Uporabljajo se za merjenje rezultatov oglasov in za to, da vam prikažejo ustrezne oglase, na tej spletni strani in drugih. Lahko uporabljajo identifikator, ki prepozna vaš brskalnik na različnih spletnih straneh."
     }
   },
   "closeButton": {

@@ -1,8 +1,8 @@
 {
   "_license": "Copyright (c) 2025-2026 Voxxy Creative Lab Limited. All rights reserved. Proprietary and confidential. Unauthorized copying, modification, or use is strictly prohibited.",
   "banner": {
-    "title": "Usamos cookies para alimentar a criatividade",
-    "description": "Utilizamos cookies para personalizar conteúdo e anúncios, para fornecer funcionalidades de redes sociais e para analisar o nosso tráfego. Também partilhamos informações sobre a utilização do nosso site com os nossos parceiros de redes sociais, publicidade e análise, que as podem combinar com outras informações que lhes forneceu ou que recolheram a partir da sua utilização dos seus serviços."
+    "title": "Utilizamos cookies",
+    "description": "Alguns cookies são necessários para que este site funcione. Cabe-lhe decidir se também podemos utilizar cookies de preferências, de estatísticas e de marketing. Estes podem recolher dados pessoais, como um identificador do seu navegador e as páginas que visita. Em Detalhes pode ver os cookies encontrados neste site e, quando conhecido, o respetivo fornecedor. Pode alterar a sua escolha a qualquer momento com o botão no canto inferior da página."
   },
   "tabs": {
     "consent": "Consentimento",
@@ -19,7 +19,7 @@
   },
   "about": {
     "title": "Sobre os cookies",
-    "description": "Os cookies são pequenos ficheiros de texto que podem ser utilizados pelos sites para tornar a experiência do utilizador mais eficiente. A lei estabelece que podemos armazenar cookies no seu dispositivo se forem estritamente necessários para o funcionamento deste site. Para todos os outros tipos de cookies, precisamos da sua autorização.",
+    "description": "Os cookies são pequenos ficheiros de texto que um site guarda no seu navegador. Os cookies de que o site precisa para funcionar estão sempre ativos. Para todos os outros cookies, escolhe se os podemos utilizar e pode alterar a sua escolha a qualquer momento.",
     "privacyLink": "Para mais informações, consulte a nossa {link}.",
     "privacyLinkText": "Política de Privacidade",
     "controllerText": "{controller} é o responsável pelo tratamento dos seus dados pessoais.",
@@ -29,19 +29,19 @@
   "categories": {
     "necessary": {
       "name": "Necessários",
-      "description": "Os cookies necessários ajudam a tornar um site utilizável, permitindo funções básicas como a navegação na página e o acesso a áreas seguras do site. O site não pode funcionar corretamente sem estes cookies."
+      "description": "Necessários para que o site funcione, por exemplo para memorizar a sua escolha sobre cookies. Estão sempre ativos."
     },
     "preferences": {
       "name": "Preferências",
-      "description": "Os cookies de preferência permitem que um site memorize informações que alteram o comportamento ou o aspeto do site, como o seu idioma preferido ou a região em que se encontra."
+      "description": "Memorizam as escolhas que faz no site, como o seu idioma ou região, para que não tenha de as fazer novamente."
     },
     "analytics": {
       "name": "Estatísticas",
-      "description": "Os cookies estatísticos ajudam os proprietários de sites a entender como os visitantes interagem com os sites, recolhendo e reportando informações de forma anónima."
+      "description": "Ajudam-nos a ver como os visitantes utilizam o site, por exemplo que páginas são vistas e durante quanto tempo. Podem utilizar um identificador que reconhece o seu navegador em visitas posteriores."
     },
     "marketing": {
       "name": "Marketing",
-      "description": "Os cookies de marketing são utilizados para rastrear visitantes em sites. A intenção é exibir anúncios relevantes e envolventes para o utilizador individual e, portanto, mais valiosos para editores e anunciantes terceiros."
+      "description": "São utilizados para medir os resultados dos anúncios e para lhe mostrar anúncios relevantes, neste site e noutros. Podem utilizar um identificador que reconhece o seu navegador em diferentes sites."
     }
   },
   "closeButton": {

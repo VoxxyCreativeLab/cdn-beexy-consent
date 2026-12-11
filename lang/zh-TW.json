@@ -1,8 +1,8 @@
 {
   "_license": "Copyright (c) 2025-2026 Voxxy Creative Lab Limited. All rights reserved. Proprietary and confidential. Unauthorized copying, modification, or use is strictly prohibited.",
   "banner": {
-    "title": "我們使用 Cookie 激發創意",
-    "description": "我們使用 Cookie 來提供個人化內容與廣告、社群媒體功能以及流量分析。我們也會將您的網站使用資訊與社群媒體、廣告和分析合作夥伴分享，他們可能會將這些資訊與您提供給他們的其他資訊或他們透過您使用其服務所收集的資訊加以整合。"
+    "title": "我們使用 Cookie",
+    "description": "本網站的運作需要部分 Cookie。您可以決定是否允許我們也使用偏好、分析和行銷 Cookie。這些 Cookie 可能會收集個人資料，例如您瀏覽器的 ID 和您造訪的網頁。在「詳細資訊」中，您可以查看在本網站上發現的 Cookie，以及已知情況下的提供者。您可以隨時透過頁面底部角落的按鈕變更您的選擇。"
   },
   "tabs": {
     "consent": "同意",
@@ -19,7 +19,7 @@
   },
   "about": {
     "title": "關於 Cookie",
-    "description": "Cookie 是網站用來提升使用者體驗的小型文字檔案。根據法律規定，若 Cookie 對本網站的正常運作不可或缺，我們可以將其儲存在您的裝置上。對於所有其他類型的 Cookie，我們需要取得您的同意。",
+    "description": "Cookie 是網站儲存在您瀏覽器中的小型文字檔案。網站運作所需的 Cookie 始終啟用。對於所有其他 Cookie，您可以選擇是否允許我們使用，並可隨時變更您的選擇。",
     "privacyLink": "如需瞭解更多資訊，請參閱我們的{link}。",
     "privacyLinkText": "隱私權政策",
     "controllerText": "{controller} 是負責處理您個人資料的資料控制者。",
@@ -29,19 +29,19 @@
   "categories": {
     "necessary": {
       "name": "必要",
-      "description": "必要 Cookie 透過啟用頁面導覽及存取網站安全區域等基本功能，協助網站正常運作。缺少這些 Cookie，網站將無法正常運行。"
+      "description": "網站運作所必需，例如用於記住您對 Cookie 的選擇。始終啟用。"
     },
     "preferences": {
       "name": "偏好",
-      "description": "偏好 Cookie 使網站能夠記住會影響網站行為或外觀的資訊，例如您偏好的語言或所在地區。"
+      "description": "記住您在網站上所做的選擇，例如語言或地區，讓您不必再次選擇。"
     },
     "analytics": {
       "name": "分析",
-      "description": "分析 Cookie 透過匿名收集與回報資訊，協助網站擁有者瞭解訪客與網站的互動方式。"
+      "description": "協助我們瞭解訪客如何使用網站，例如瀏覽了哪些網頁以及瀏覽了多久。可能會使用一個在您日後造訪時識別您瀏覽器的 ID。"
     },
     "marketing": {
       "name": "行銷",
-      "description": "行銷 Cookie 用於跨網站追蹤訪客。其目的是向個別使用者顯示相關且具吸引力的廣告，從而為發佈商和第三方廣告商帶來更高的價值。"
+      "description": "用於衡量廣告成效，並在本網站和其他網站上向您顯示相關廣告。可能會使用一個在不同網站間識別您瀏覽器的 ID。"
     }
   },
   "closeButton": {

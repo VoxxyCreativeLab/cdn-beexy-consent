@@ -1,7 +1,7 @@
 {
   "_license": "Copyright (c) 2025-2026 Voxxy Creative Lab Limited. All rights reserved. Proprietary and confidential. Unauthorized copying, modification, or use is strictly prohibited.",
-  "configVersion": "2.0.0",
-  "lastUpdated": "2026-03-22",
+  "configVersion": "2.0.1",
+  "lastUpdated": "2026-12-10",
   "consentMode": {
     "waitForUpdate": 500
   },
@@ -249,8 +249,8 @@
   "texts": {
     "en": {
       "banner": {
-        "title": "We use cookies to fuel creativity",
-        "description": "We use cookies to personalise content and ads, to provide social media features and to analyse our traffic. We also share information about your use of our site with our social media, advertising and analytics partners who may combine it with other information that you’ve provided to them or that they’ve collected from your use of their services."
+        "title": "We use cookies",
+        "description": "Some cookies are needed for this website to work. You decide whether we may also use cookies for preferences, statistics and marketing. These can collect personal data, such as an ID for your browser and the pages you visit. Under Details you can see the cookies found on this website and, where known, their provider. You can change your choice at any time with the button in the bottom corner of the page."
       },
       "tabs": {
         "consent": "Consent",
@@ -267,7 +267,7 @@
       },
       "about": {
         "title": "About Cookies",
-        "description": "Cookies are small text files that can be used by websites to make a user experience more efficient. The law states that we can store cookies on your device if they are strictly necessary for the operation of this site. For all other types of cookies we need your permission.",
+        "description": "Cookies are small text files that a website stores in your browser. Cookies the website needs to work are always on. For all other cookies, you choose whether we may use them, and you can change your choice at any time.",
         "privacyLink": "For more information, see our {link}.",
         "privacyLinkText": "Privacy Policy",
         "controllerText": "{controller} is the data controller responsible for the processing of your personal data.",
@@ -277,19 +277,19 @@
       "categories": {
         "necessary": {
           "name": "Necessary",
-          "description": "Necessary cookies help make a website usable by enabling basic functions like page navigation and access to secure areas of the website. The website cannot function properly without these cookies."
+          "description": "Needed for the website to work, for example to remember your cookie choice. They are always on."
         },
         "preferences": {
           "name": "Preferences",
-          "description": "Preference cookies enable a website to remember information that changes the way the website behaves or looks, like your preferred language or the region that you are in."
+          "description": "These cookies remember choices you make on the website, such as your language or region, so you do not have to make them again."
         },
         "analytics": {
           "name": "Statistics",
-          "description": "Statistic cookies help website owners to understand how visitors interact with websites by collecting and reporting information anonymously."
+          "description": "These cookies help us see how visitors use the website, for example which pages are viewed and for how long. They can use an ID that identifies your browser on later visits."
         },
         "marketing": {
           "name": "Marketing",
-          "description": "Marketing cookies are used to track visitors across websites. The intention is to display ads that are relevant and engaging for the individual user and thereby more valuable for publishers and third party advertisers."
+          "description": "Used to measure the results of ads and to show you relevant ads, on this website and on others. They can use an ID that identifies your browser across websites."
         }
       },
       "closeButton": {

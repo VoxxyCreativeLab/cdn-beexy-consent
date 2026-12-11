@@ -1,8 +1,8 @@
 {
   "_license": "Copyright (c) 2025-2026 Voxxy Creative Lab Limited. All rights reserved. Proprietary and confidential. Unauthorized copying, modification, or use is strictly prohibited.",
   "banner": {
-    "title": "Naudojame slapukus kūrybiškumui skatinti",
-    "description": "Naudojame slapukus turiniui ir reklamai personalizuoti, socialinių tinklų funkcijoms teikti ir srautui analizuoti. Taip pat dalinamės informacija apie jūsų naudojimąsi mūsų svetaine su socialinių tinklų, reklamos ir analitikos partneriais, kurie gali ją sujungti su kita informacija, kurią jiems pateikėte arba kurią jie surinko naudojantis jų paslaugomis."
+    "title": "Naudojame slapukus",
+    "description": "Kai kurie slapukai būtini, kad ši svetainė veiktų. Jūs sprendžiate, ar galime naudoti ir nuostatų, statistikos bei rinkodaros slapukus. Jie gali rinkti asmens duomenis, pavyzdžiui, jūsų naršyklės identifikatorių ir puslapius, kuriuos lankote. Skiltyje Išsamiau galite matyti šioje svetainėje rastus slapukus ir, jei žinomas, jų tiekėją. Savo pasirinkimą bet kada galite pakeisti mygtuku, esančiu apatiniame puslapio kampe."
   },
   "tabs": {
     "consent": "Sutikimas",
@@ -19,7 +19,7 @@
   },
   "about": {
     "title": "Apie slapukus",
-    "description": "Slapukai yra maži tekstiniai failai, kuriuos svetainės gali naudoti naudotojo patirčiai efektyvinti. Įstatymai nurodo, kad galime saugoti slapukus jūsų įrenginyje, jei jie yra griežtai būtini šios svetainės veikimui. Visiems kitiems slapukų tipams mums reikia jūsų sutikimo.",
+    "description": "Slapukai yra maži tekstiniai failai, kuriuos svetainė išsaugo jūsų naršyklėje. Slapukai, kurių svetainei reikia, kad ji veiktų, visada įjungti. Dėl visų kitų slapukų jūs pasirenkate, ar galime juos naudoti, ir savo pasirinkimą galite bet kada pakeisti.",
     "privacyLink": "Daugiau informacijos rasite mūsų {link}.",
     "privacyLinkText": "Privatumo politikoje",
     "controllerText": "{controller} yra jūsų asmens duomenų valdytojas, atsakingas už jų tvarkymą.",
@@ -29,19 +29,19 @@
   "categories": {
     "necessary": {
       "name": "Būtinieji",
-      "description": "Būtinieji slapukai padeda padaryti svetainę naudojamą, įgalindami pagrindines funkcijas, tokias kaip puslapių naršymas ir prieiga prie saugių zonų. Svetainė negali tinkamai veikti be šių slapukų."
+      "description": "Būtini svetainės veikimui, pavyzdžiui, kad būtų įsimintas jūsų pasirinkimas dėl slapukų. Jie visada įjungti."
     },
     "preferences": {
       "name": "Nuostatų",
-      "description": "Nuostatų slapukai leidžia svetainei atsiminti informaciją, kuri keičia svetainės elgesį ar išvaizdą, pavyzdžiui, pageidaujamą kalbą ar regioną."
+      "description": "Įsimena jūsų svetainėje atliktus pasirinkimus, pavyzdžiui, kalbą ar regioną, kad nereikėtų jų atlikti iš naujo."
     },
     "analytics": {
       "name": "Statistiniai",
-      "description": "Statistiniai slapukai padeda svetainių savininkams suprasti, kaip lankytojai sąveikauja su svetainėmis, anonimiškai renkant ir pateikiant informaciją."
+      "description": "Padeda mums matyti, kaip lankytojai naudojasi svetaine, pavyzdžiui, kurie puslapiai peržiūrimi ir kiek laiko. Jie gali naudoti identifikatorių, kuris atpažįsta jūsų naršyklę per vėlesnius apsilankymus."
     },
     "marketing": {
       "name": "Rinkodaros",
-      "description": "Rinkodaros slapukai naudojami lankytojams sekti įvairiose svetainėse. Tikslas - rodyti reklamas, kurios yra aktualios ir patrauklios atskiram naudotojui ir todėl vertingesnės leidėjams bei trečiųjų šalių reklamuotojams."
+      "description": "Naudojami reklamos rezultatams matuoti ir jums aktualiai reklamai rodyti, šioje svetainėje ir kitose. Jie gali naudoti identifikatorių, kuris atpažįsta jūsų naršyklę skirtingose svetainėse."
     }
   },
   "closeButton": {

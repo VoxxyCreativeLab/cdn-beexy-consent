@@ -1,8 +1,8 @@
 {
   "_license": "Copyright (c) 2025-2026 Voxxy Creative Lab Limited. All rights reserved. Proprietary and confidential. Unauthorized copying, modification, or use is strictly prohibited.",
   "banner": {
-    "title": "Koristimo kolačiće za poticanje kreativnosti",
-    "description": "Koristimo kolačiće za personalizaciju sadržaja i oglasa, za pružanje značajki društvenih mreža i za analizu prometa. Također dijelimo informacije o vašem korištenju naše stranice s našim partnerima za društvene mreže, oglašavanje i analitiku, koji ih mogu kombinirati s drugim informacijama koje ste im pružili ili koje su prikupili tijekom vašeg korištenja njihovih usluga."
+    "title": "Koristimo kolačiće",
+    "description": "Neki su kolačići nužni za rad ove web-stranice. Vi odlučujete smijemo li koristiti i kolačiće za postavke, statistiku i marketing. Oni mogu prikupljati osobne podatke, poput identifikatora vašeg preglednika i stranica koje posjećujete. U odjeljku Detalji možete vidjeti kolačiće pronađene na ovoj web-stranici i, ako je poznat, njihovog pružatelja. Svoj odabir možete promijeniti u bilo kojem trenutku gumbom u donjem kutu stranice."
   },
   "tabs": {
     "consent": "Suglasnost",
@@ -19,7 +19,7 @@
   },
   "about": {
     "title": "O kolačićima",
-    "description": "Kolačići su male tekstualne datoteke koje web-stranice mogu koristiti kako bi korisničko iskustvo učinile učinkovitijim. Zakon nalaže da kolačiće možemo pohraniti na vaš uređaj ako su nužno potrebni za rad ove stranice. Za sve ostale vrste kolačića potrebna nam je vaša dozvola.",
+    "description": "Kolačići su male tekstualne datoteke koje web-stranica sprema u vaš preglednik. Kolačići koji su web-stranici potrebni za rad uvijek su uključeni. Za sve ostale kolačiće vi birate smijemo li ih koristiti, a svoj odabir možete promijeniti u bilo kojem trenutku.",
     "privacyLink": "Za više informacija pogledajte našu {link}.",
     "privacyLinkText": "Politiku privatnosti",
     "controllerText": "{controller} je voditelj obrade podataka odgovoran za obradu vaših osobnih podataka.",
@@ -29,19 +29,19 @@
   "categories": {
     "necessary": {
       "name": "Nužni",
-      "description": "Nužni kolačići omogućuju osnovne funkcije web-stranice poput navigacije i pristupa zaštićenim dijelovima. Web-stranica ne može ispravno funkcionirati bez ovih kolačića."
+      "description": "Nužni za rad web-stranice, na primjer za pamćenje vašeg odabira kolačića. Uvijek su uključeni."
     },
     "preferences": {
       "name": "Postavke",
-      "description": "Kolačići postavki omogućuju web-stranici pamćenje informacija koje mijenjaju ponašanje ili izgled stranice, poput željenog jezika ili regije u kojoj se nalazite."
+      "description": "Pamte odabire koje napravite na web-stranici, poput vašeg jezika ili regije, kako ih ne biste morali ponovno odabirati."
     },
     "analytics": {
       "name": "Statistički",
-      "description": "Statistički kolačići pomažu vlasnicima web-stranica razumjeti kako posjetitelji koriste stranice prikupljanjem i izvještavanjem informacija anonimno."
+      "description": "Pomažu nam vidjeti kako posjetitelji koriste web-stranicu, na primjer koje se stranice pregledavaju i koliko dugo. Mogu koristiti identifikator koji prepoznaje vaš preglednik pri kasnijim posjetima."
     },
     "marketing": {
       "name": "Marketinški",
-      "description": "Marketinški kolačići koriste se za praćenje posjetitelja na raznim web-stranicama. Namjera je prikazivanje oglasa koji su relevantni i zanimljivi za pojedinog korisnika te time vredniji za izdavače i oglašivače."
+      "description": "Koriste se za mjerenje rezultata oglasa i kako bi vam se prikazivali relevantni oglasi, na ovoj web-stranici i na drugima. Mogu koristiti identifikator koji prepoznaje vaš preglednik na različitim web-stranicama."
     }
   },
   "closeButton": {

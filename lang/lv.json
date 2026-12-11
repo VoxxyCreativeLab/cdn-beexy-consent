@@ -1,8 +1,8 @@
 {
   "_license": "Copyright (c) 2025-2026 Voxxy Creative Lab Limited. All rights reserved. Proprietary and confidential. Unauthorized copying, modification, or use is strictly prohibited.",
   "banner": {
-    "title": "Mēs izmantojam sīkdatnes, lai veicinātu radošumu",
-    "description": "Mēs izmantojam sīkdatnes, lai personalizētu saturu un reklāmas, nodrošinātu sociālo tīklu funkcijas un analizētu datplūsmu. Mēs arī dalāmies ar informāciju par jūsu vietnes lietošanu ar mūsu sociālo tīklu, reklāmas un analītikas partneriem, kuri to var apvienot ar citu informāciju, ko esat tiem snieguši vai ko tie ir ievākuši no jūsu pakalpojumu izmantošanas."
+    "title": "Mēs izmantojam sīkdatnes",
+    "description": "Dažas sīkdatnes ir nepieciešamas, lai šī vietne darbotos. Jūs izlemjat, vai mēs drīkstam izmantot arī preferenču, statistikas un mārketinga sīkdatnes. Tās var vākt personas datus, piemēram, jūsu pārlūkprogrammas ID un lapas, ko apmeklējat. Sadaļā Detaļas varat redzēt šajā vietnē atrastās sīkdatnes un, ja zināms, to pakalpojumu sniedzēju. Savu izvēli varat jebkurā laikā mainīt ar pogu lapas apakšējā stūrī."
   },
   "tabs": {
     "consent": "Piekrišana",
@@ -19,7 +19,7 @@
   },
   "about": {
     "title": "Par sīkdatnēm",
-    "description": "Sīkdatnes ir nelieli teksta faili, ko vietnes var izmantot, lai padarītu lietotāja pieredzi efektīvāku. Likums nosaka, ka mēs varam saglabāt sīkdatnes jūsu ierīcē, ja tās ir noteikti nepieciešamas šīs vietnes darbībai. Visiem pārējiem sīkdatņu veidiem mums ir nepieciešama jūsu piekrišana.",
+    "description": "Sīkdatnes ir nelieli teksta faili, ko vietne saglabā jūsu pārlūkprogrammā. Sīkdatnes, kas vietnei nepieciešamas darbībai, vienmēr ir ieslēgtas. Par visām pārējām sīkdatnēm jūs izvēlaties, vai mēs drīkstam tās izmantot, un savu izvēli varat jebkurā laikā mainīt.",
     "privacyLink": "Plašāku informāciju skatiet mūsu {link}.",
     "privacyLinkText": "Privātuma politikā",
     "controllerText": "{controller} ir jūsu personas datu apstrādes pārzinis.",
@@ -29,19 +29,19 @@
   "categories": {
     "necessary": {
       "name": "Nepieciešamās",
-      "description": "Nepieciešamās sīkdatnes palīdz padarīt vietni lietojamu, nodrošinot pamata funkcijas, piemēram, lapu navigāciju un piekļuvi drošām zonām. Vietne nevar pareizi darboties bez šīm sīkdatnēm."
+      "description": "Nepieciešamas vietnes darbībai, piemēram, lai atcerētos jūsu izvēli par sīkdatnēm. Tās vienmēr ir ieslēgtas."
     },
     "preferences": {
       "name": "Preferenču",
-      "description": "Preferenču sīkdatnes ļauj vietnei atcerēties informāciju, kas maina vietnes uzvedību vai izskatu, piemēram, jūsu vēlamo valodu vai reģionu."
+      "description": "Atceras jūsu izvēles vietnē, piemēram, valodu vai reģionu, lai jums tās nebūtu jāizdara vēlreiz."
     },
     "analytics": {
       "name": "Statistikas",
-      "description": "Statistikas sīkdatnes palīdz vietņu īpašniekiem saprast, kā apmeklētāji mijiedarbojas ar vietnēm, anonīmi vācot un ziņojot informāciju."
+      "description": "Palīdz mums redzēt, kā apmeklētāji izmanto vietni, piemēram, kuras lapas tiek skatītas un cik ilgi. Tās var izmantot ID, kas atpazīst jūsu pārlūkprogrammu turpmākajos apmeklējumos."
     },
     "marketing": {
       "name": "Mārketinga",
-      "description": "Mārketinga sīkdatnes tiek izmantotas, lai izsekotu apmeklētājus dažādās vietnēs. Mērķis ir rādīt reklāmas, kas ir atbilstošas un saistošas atsevišķam lietotājam un tādējādi vērtīgākas izdevējiem un trešo pušu reklāmdevējiem."
+      "description": "Tiek izmantotas, lai mērītu reklāmu rezultātus un rādītu jums atbilstošas reklāmas šajā vietnē un citās. Tās var izmantot ID, kas atpazīst jūsu pārlūkprogrammu dažādās vietnēs."
     }
   },
   "closeButton": {

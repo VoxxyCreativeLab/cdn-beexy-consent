@@ -1,8 +1,8 @@
 {
   "_license": "Copyright (c) 2025-2026 Voxxy Creative Lab Limited. All rights reserved. Proprietary and confidential. Unauthorized copying, modification, or use is strictly prohibited.",
   "banner": {
-    "title": "Sütiket használunk a kreativitás támogatásához",
-    "description": "Sütiket használunk a tartalom és hirdetések személyre szabásához, közösségi média funkciók biztosításához és forgalmunk elemzéséhez. Információkat osztunk meg weboldalunk használatáról közösségi média, hirdetési és elemzési partnereinkkel is, akik ezeket kombinálhatják más, Ön által megadott vagy az általuk gyűjtött információkkal."
+    "title": "Sütiket használunk",
+    "description": "Egyes sütik szükségesek ennek a weboldalnak a működéséhez. Ön dönti el, hogy használhatunk-e beállítási, statisztikai és marketingsütiket is. Ezek személyes adatokat gyűjthetnek, például a böngészője azonosítóját és az Ön által meglátogatott oldalakat. A Részletek alatt megtekintheti az ezen a weboldalon talált sütiket és, ha ismert, a szolgáltatójukat. Választását bármikor módosíthatja az oldal alsó sarkában lévő gombbal."
   },
   "tabs": {
     "consent": "Hozzájárulás",
@@ -19,7 +19,7 @@
   },
   "about": {
     "title": "A sütikről",
-    "description": "A sütik kis szöveges fájlok, amelyeket a weboldalak a felhasználói élmény hatékonyabbá tételére használhatnak. A törvény szerint sütiket tárolhatunk az Ön eszközén, ha azok feltétlenül szükségesek az oldal működéséhez. Minden más típusú sütihez az Ön hozzájárulása szükséges.",
+    "description": "A sütik kis szöveges fájlok, amelyeket egy weboldal a böngészőjében tárol. A weboldal működéséhez szükséges sütik mindig be vannak kapcsolva. Minden más sütiről Ön dönti el, hogy használhatjuk-e, és választását bármikor módosíthatja.",
     "privacyLink": "További információkért tekintse meg {link}.",
     "privacyLinkText": "Adatvédelmi szabályzatunkat",
     "controllerText": "{controller} az Ön személyes adatainak kezeléséért felelős adatkezelő.",
@@ -29,19 +29,19 @@
   "categories": {
     "necessary": {
       "name": "Szükséges",
-      "description": "A szükséges sütik segítik a weboldal használhatóságát az alapvető funkciók, például az oldalnavigáció és a biztonságos területekhez való hozzáférés biztosításával. A weboldal nem működhet megfelelően ezen sütik nélkül."
+      "description": "A weboldal működéséhez szükségesek, például a sütikkel kapcsolatos választásának megjegyzéséhez. Mindig be vannak kapcsolva."
     },
     "preferences": {
       "name": "Beállítások",
-      "description": "A beállítási sütik lehetővé teszik a weboldal számára, hogy megjegyezzen olyan információkat, amelyek megváltoztatják a weboldal viselkedését vagy megjelenését, például az Ön által előnyben részesített nyelvet vagy régiót."
+      "description": "Megjegyzik a weboldalon tett választásait, például a nyelvét vagy a régióját, hogy ne kelljen újra megadnia őket."
     },
     "analytics": {
       "name": "Statisztikai",
-      "description": "A statisztikai sütik segítenek a weboldalak tulajdonosainak megérteni, hogyan lépnek kapcsolatba a látogatók a weboldalakkal, információkat gyűjtve és jelentve anonim módon."
+      "description": "Segítenek nekünk látni, hogyan használják a látogatók a weboldalt, például mely oldalakat nézik meg és mennyi ideig. Használhatnak olyan azonosítót, amely a későbbi látogatások során felismeri a böngészőjét."
     },
     "marketing": {
       "name": "Marketing",
-      "description": "A marketing sütiket a látogatók weboldalak közötti nyomon követésére használják. A cél olyan hirdetések megjelenítése, amelyek relevánsak és érdekesek az adott felhasználó számára, és ezáltal értékesebbek a kiadók és harmadik féltől származó hirdetők számára."
+      "description": "A hirdetések eredményeinek mérésére és az Ön számára releváns hirdetések megjelenítésére szolgálnak, ezen a weboldalon és másokon is. Használhatnak olyan azonosítót, amely különböző weboldalakon felismeri a böngészőjét."
     }
   },
   "closeButton": {
@@ -51,8 +51,8 @@
     "ariaLabel": "Süti-beállítások kezelése"
   },
   "aria": {
-    "toggleLabel": "{name} sütik",
-    "toggleLabelAlwaysOn": "{name} sütik (mindig aktív)"
+    "toggleLabel": "Sütik: {name}",
+    "toggleLabelAlwaysOn": "Sütik: {name} (mindig aktív)"
   },
   "cookieTable": {
     "name": "Név",
@@ -114,7 +114,7 @@
     }
   },
   "unknownCookies": {
-    "title": "Ismeretlen cookie-k",
-    "intro": "Ezeket a cookie-kat észleltük az oldalon, de a céljuk nincs besorolva. Részletekért forduljon az oldal tulajdonosához."
+    "title": "Ismeretlen sütik",
+    "intro": "Ezeket a sütiket észleltük az oldalon, de a céljuk nincs besorolva. Részletekért forduljon az oldal tulajdonosához."
   }
 }

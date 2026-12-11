@@ -1,8 +1,8 @@
 {
   "_license": "Copyright (c) 2025-2026 Voxxy Creative Lab Limited. All rights reserved. Proprietary and confidential. Unauthorized copying, modification, or use is strictly prohibited.",
   "banner": {
-    "title": "Wij gebruiken cookies om creativiteit te voeden",
-    "description": "Wij gebruiken cookies om content en advertenties te personaliseren, om functies voor sociale media te bieden en om ons verkeer te analyseren. Ook delen wij informatie over uw gebruik van onze site met onze partners voor sociale media, advertenties en analyse, die deze kunnen combineren met andere informatie die u aan hen heeft verstrekt of die zij hebben verzameld op basis van uw gebruik van hun diensten."
+    "title": "Wij gebruiken cookies",
+    "description": "Sommige cookies zijn nodig om deze website te laten werken. U bepaalt of wij ook cookies voor voorkeuren, statistieken en marketing mogen gebruiken. Deze kunnen persoonsgegevens verzamelen, zoals een ID van uw browser en de pagina's die u bezoekt. Onder Details ziet u de cookies die op deze website zijn gevonden en, waar bekend, de aanbieder ervan. U kunt uw keuze op elk moment wijzigen met de knop in de hoek onderaan de pagina."
   },
   "tabs": {
     "consent": "Toestemming",
@@ -19,7 +19,7 @@
   },
   "about": {
     "title": "Over cookies",
-    "description": "Cookies zijn kleine tekstbestanden die door websites kunnen worden gebruikt om de gebruikerservaring efficiënter te maken. Volgens de wet mogen wij cookies op uw apparaat opslaan als ze strikt noodzakelijk zijn voor het gebruik van de site. Voor alle andere soorten cookies hebben wij uw toestemming nodig.",
+    "description": "Cookies zijn kleine tekstbestanden die een website in uw browser opslaat. Cookies die de website nodig heeft om te werken, staan altijd aan. Voor alle andere cookies kiest u of wij ze mogen gebruiken, en u kunt uw keuze op elk moment wijzigen.",
     "privacyLink": "Raadpleeg ons {link} voor meer informatie.",
     "privacyLinkText": "Privacybeleid",
     "controllerText": "{controller} is de verwerkingsverantwoordelijke voor de verwerking van uw persoonsgegevens.",
@@ -29,19 +29,19 @@
   "categories": {
     "necessary": {
       "name": "Noodzakelijk",
-      "description": "Noodzakelijke cookies helpen een website bruikbaar te maken door basisfuncties zoals paginanavigatie en toegang tot beveiligde delen van de website mogelijk te maken. De website kan niet goed functioneren zonder deze cookies."
+      "description": "Nodig om de website te laten werken, bijvoorbeeld om uw cookiekeuze te onthouden. Ze staan altijd aan."
     },
     "preferences": {
       "name": "Voorkeuren",
-      "description": "Voorkeurscookies stellen een website in staat om informatie te onthouden die het gedrag of het uiterlijk van de website verandert, zoals uw voorkeurstaal of de regio waarin u zich bevindt."
+      "description": "Deze cookies onthouden keuzes die u op de website maakt, zoals uw taal of regio, zodat u ze niet opnieuw hoeft te maken."
     },
     "analytics": {
       "name": "Statistieken",
-      "description": "Statistische cookies helpen website-eigenaren te begrijpen hoe bezoekers omgaan met websites door anoniem informatie te verzamelen en te rapporteren."
+      "description": "Deze cookies helpen ons te zien hoe bezoekers de website gebruiken, bijvoorbeeld welke pagina's worden bekeken en hoe lang. Ze kunnen een ID gebruiken die uw browser bij latere bezoeken herkent."
     },
     "marketing": {
       "name": "Marketing",
-      "description": "Marketingcookies worden gebruikt om bezoekers te volgen op verschillende websites. Het doel is om advertenties weer te geven die relevant en aantrekkelijk zijn voor de individuele gebruiker en daardoor waardevoller voor uitgevers en externe adverteerders."
+      "description": "Deze cookies worden gebruikt om de resultaten van advertenties te meten en om u relevante advertenties te tonen, op deze website en op andere. Ze kunnen een ID gebruiken die uw browser op verschillende websites herkent."
     }
   },
   "closeButton": {
@@ -51,8 +51,8 @@
     "ariaLabel": "Cookievoorkeuren beheren"
   },
   "aria": {
-    "toggleLabel": "{name}-cookies",
-    "toggleLabelAlwaysOn": "{name}-cookies (altijd actief)"
+    "toggleLabel": "Cookies: {name}",
+    "toggleLabelAlwaysOn": "Cookies: {name} (altijd actief)"
   },
   "cookieTable": {
     "name": "Naam",

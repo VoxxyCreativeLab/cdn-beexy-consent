@@ -1,8 +1,8 @@
 {
   "_license": "Copyright (c) 2025-2026 Voxxy Creative Lab Limited. All rights reserved. Proprietary and confidential. Unauthorized copying, modification, or use is strictly prohibited.",
   "banner": {
-    "title": "Yaratıcılığı beslemek için çerezleri kullanıyoruz",
-    "description": "İçeriği ve reklamları kişiselleştirmek, sosyal medya özellikleri sunmak ve trafiğimizi analiz etmek için çerezleri kullanıyoruz. Sitemizi kullanımınıza ilişkin bilgileri; sosyal medya, reklamcılık ve analiz ortaklarımızla da paylaşıyoruz. Bu ortaklar, söz konusu bilgileri kendilerine sağladığınız veya hizmetlerini kullanımınız sırasında topladıkları diğer bilgilerle birleştirebilir."
+    "title": "Çerez kullanıyoruz",
+    "description": "Bu web sitesinin çalışması için bazı çerezler gereklidir. Tercih, analitik ve pazarlama çerezlerini de kullanıp kullanamayacağımıza siz karar verirsiniz. Bu çerezler, tarayıcınıza ait bir kimlik ve ziyaret ettiğiniz sayfalar gibi kişisel verileri toplayabilir. Ayrıntılar bölümünde bu web sitesinde bulunan çerezleri ve biliniyorsa sağlayıcılarını görebilirsiniz. Seçiminizi istediğiniz zaman sayfanın alt köşesindeki düğmeyle değiştirebilirsiniz."
   },
   "tabs": {
     "consent": "Onay",
@@ -19,7 +19,7 @@
   },
   "about": {
     "title": "Çerezler Hakkında",
-    "description": "Çerezler, web sitelerinin kullanıcı deneyimini daha verimli hale getirmek için kullanabildiği küçük metin dosyalarıdır. Yasa, yalnızca bu sitenin çalışması için kesinlikle gerekli olan çerezleri cihazınızda saklamamıza izin vermektedir. Diğer tüm çerez türleri için izninize ihtiyacımız vardır.",
+    "description": "Çerezler, bir web sitesinin tarayıcınızda depoladığı küçük metin dosyalarıdır. Web sitesinin çalışması için gereken çerezler her zaman etkindir. Diğer tüm çerezler için bunları kullanıp kullanamayacağımızı siz seçersiniz ve seçiminizi istediğiniz zaman değiştirebilirsiniz.",
     "privacyLink": "Daha fazla bilgi için {link} sayfamızı inceleyin.",
     "privacyLinkText": "Gizlilik Politikası",
     "controllerText": "{controller}, kişisel verilerinizin işlenmesinden sorumlu veri sorumlusudur.",
@@ -29,19 +29,19 @@
   "categories": {
     "necessary": {
       "name": "Gerekli",
-      "description": "Gerekli çerezler, sayfa gezinme ve web sitesinin güvenli alanlarına erişim gibi temel işlevleri etkinleştirerek web sitesini kullanılabilir kılar. Web sitesi bu çerezler olmadan düzgün çalışamaz."
+      "description": "Web sitesinin çalışması için gereklidir, örneğin çerez seçiminizi hatırlamak için. Her zaman etkindir."
     },
     "preferences": {
       "name": "Tercihler",
-      "description": "Tercih çerezleri, web sitesinin tercih ettiğiniz dil veya bulunduğunuz bölge gibi görünüm ve davranışını etkileyen bilgileri hatırlamasını sağlar."
+      "description": "Web sitesinde yaptığınız seçimleri, örneğin dilinizi veya bölgenizi hatırlar; böylece bunları tekrar yapmanız gerekmez."
     },
     "analytics": {
       "name": "Analitik",
-      "description": "Analitik çerezleri, anonim olarak bilgi toplayıp raporlayarak web sitesi sahiplerinin ziyaretçilerin web siteleriyle nasıl etkileşime girdiğini anlamasına yardımcı olur."
+      "description": "Ziyaretçilerin web sitesini nasıl kullandığını, örneğin hangi sayfaların ne kadar süre görüntülendiğini görmemize yardımcı olur. Sonraki ziyaretlerde tarayıcınızı tanıyan bir kimlik kullanabilir."
     },
     "marketing": {
       "name": "Pazarlama",
-      "description": "Pazarlama çerezleri, ziyaretçileri web siteleri arasında izlemek için kullanılır. Amaç, bireysel kullanıcı için alakalı ve ilgi çekici reklamlar görüntülemek ve böylece yayıncılar ile üçüncü taraf reklamverenler için daha değerli hale getirmektir."
+      "description": "Reklamların sonuçlarını ölçmek ve size bu web sitesinde ve diğerlerinde ilgili reklamlar göstermek için kullanılır. Farklı web sitelerinde tarayıcınızı tanıyan bir kimlik kullanabilir."
     }
   },
   "closeButton": {
@@ -51,8 +51,8 @@
     "ariaLabel": "Çerez tercihlerini yönet"
   },
   "aria": {
-    "toggleLabel": "{name} çerezleri",
-    "toggleLabelAlwaysOn": "{name} çerezleri (her zaman etkin)"
+    "toggleLabel": "Çerezler: {name}",
+    "toggleLabelAlwaysOn": "Çerezler: {name} (her zaman etkin)"
   },
   "cookieTable": {
     "name": "Ad",

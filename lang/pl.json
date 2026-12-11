@@ -1,8 +1,8 @@
 {
   "_license": "Copyright (c) 2025-2026 Voxxy Creative Lab Limited. All rights reserved. Proprietary and confidential. Unauthorized copying, modification, or use is strictly prohibited.",
   "banner": {
-    "title": "Używamy plików cookie, by wspierać kreatywność",
-    "description": "Używamy plików cookie do personalizacji treści i reklam, udostępniania funkcji mediów społecznościowych oraz analizy ruchu na stronie. Udostępniamy również informacje o korzystaniu z naszej witryny naszym partnerom w zakresie mediów społecznościowych, reklamy i analiz, którzy mogą łączyć je z innymi informacjami dostarczonymi przez Ciebie lub zebranymi podczas korzystania z ich usług."
+    "title": "Używamy plików cookie",
+    "description": "Niektóre pliki cookie są niezbędne do działania tej witryny. Ty decydujesz, czy możemy używać również plików cookie do preferencji, statystyk i marketingu. Mogą one zbierać dane osobowe, takie jak identyfikator Twojej przeglądarki i odwiedzane przez Ciebie strony. W sekcji Szczegóły zobaczysz pliki cookie znalezione w tej witrynie oraz, jeśli jest znany, ich dostawcę. Swój wybór możesz zmienić w dowolnym momencie za pomocą przycisku w dolnym rogu strony."
   },
   "tabs": {
     "consent": "Zgoda",
@@ -19,7 +19,7 @@
   },
   "about": {
     "title": "Informacje o plikach cookie",
-    "description": "Pliki cookie to małe pliki tekstowe, które mogą być wykorzystywane przez strony internetowe w celu zwiększenia efektywności korzystania z witryny. Prawo stanowi, że możemy przechowywać pliki cookie na Twoim urządzeniu, jeśli są one niezbędne do działania tej strony. W przypadku wszystkich innych rodzajów plików cookie potrzebujemy Twojej zgody.",
+    "description": "Pliki cookie to małe pliki tekstowe, które witryna zapisuje w Twojej przeglądarce. Pliki cookie potrzebne do działania witryny są zawsze włączone. W przypadku wszystkich innych plików cookie to Ty wybierasz, czy możemy ich używać, a swój wybór możesz zmienić w dowolnym momencie.",
     "privacyLink": "Więcej informacji znajdziesz w naszej {link}.",
     "privacyLinkText": "Polityce prywatności",
     "controllerText": "{controller} jest administratorem danych odpowiedzialnym za przetwarzanie Twoich danych osobowych.",
@@ -29,19 +29,19 @@
   "categories": {
     "necessary": {
       "name": "Niezbędne",
-      "description": "Niezbędne pliki cookie pomagają uczynić stronę użyteczną, umożliwiając podstawowe funkcje, takie jak nawigacja po stronach i dostęp do bezpiecznych obszarów. Strona nie może prawidłowo funkcjonować bez tych plików cookie."
+      "description": "Niezbędne do działania witryny, na przykład do zapamiętania Twojego wyboru dotyczącego plików cookie. Są zawsze włączone."
     },
     "preferences": {
       "name": "Preferencje",
-      "description": "Pliki cookie preferencji umożliwiają stronie zapamiętanie informacji, które zmieniają sposób zachowania lub wygląd strony, np. preferowany język lub region."
+      "description": "Zapamiętują wybory dokonane przez Ciebie w witrynie, takie jak język czy region, aby nie trzeba było dokonywać ich ponownie."
     },
     "analytics": {
       "name": "Statystyczne",
-      "description": "Statystyczne pliki cookie pomagają właścicielom stron zrozumieć, w jaki sposób odwiedzający korzystają ze stron, zbierając i raportując informacje anonimowo."
+      "description": "Pomagają nam zobaczyć, jak odwiedzający korzystają z witryny, na przykład które strony są oglądane i jak długo. Mogą używać identyfikatora, który rozpoznaje Twoją przeglądarkę podczas kolejnych wizyt."
     },
     "marketing": {
       "name": "Marketingowe",
-      "description": "Marketingowe pliki cookie służą do śledzenia odwiedzających na stronach internetowych. Celem jest wyświetlanie reklam, które są istotne i angażujące dla poszczególnych użytkowników, a tym samym bardziej wartościowe dla wydawców i reklamodawców zewnętrznych."
+      "description": "Służą do mierzenia wyników reklam i wyświetlania Ci odpowiednich reklam, w tej witrynie i w innych. Mogą używać identyfikatora, który rozpoznaje Twoją przeglądarkę w różnych witrynach."
     }
   },
   "closeButton": {

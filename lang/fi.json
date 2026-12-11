@@ -1,8 +1,8 @@
 {
   "_license": "Copyright (c) 2025-2026 Voxxy Creative Lab Limited. All rights reserved. Proprietary and confidential. Unauthorized copying, modification, or use is strictly prohibited.",
   "banner": {
-    "title": "Käytämme evästeitä luovuuden ruokkimiseen",
-    "description": "Käytämme evästeitä sisällön ja mainosten mukauttamiseen, sosiaalisen median toimintojen tarjoamiseen sekä liikenteen analysointiin. Jaamme myös tietoa sivuston käytöstäsi sosiaalisen median, mainonnan ja analytiikan kumppaneidemme kanssa, jotka voivat yhdistää ne muihin tietoihin, joita olet antanut heille tai joita he ovat keränneet palveluidensa käytöstä."
+    "title": "Käytämme evästeitä",
+    "description": "Osa evästeistä on välttämättömiä, jotta tämä sivusto toimii. Sinä päätät, saammeko käyttää myös asetus-, tilasto- ja markkinointievästeitä. Ne voivat kerätä henkilötietoja, kuten selaimesi tunnisteen ja sivut, joilla vierailet. Tiedot-välilehdellä näet tältä sivustolta löydetyt evästeet ja, jos se tiedetään, niiden tarjoajan. Voit muuttaa valintaasi milloin tahansa sivun alakulman painikkeesta."
   },
   "tabs": {
     "consent": "Suostumus",
@@ -19,7 +19,7 @@
   },
   "about": {
     "title": "Tietoa evästeistä",
-    "description": "Evästeet ovat pieniä tekstitiedostoja, joiden avulla verkkosivustot voivat tehostaa käyttäjäkokemusta. Lain mukaan voimme tallentaa evästeitä laitteellesi, jos ne ovat välttämättömiä sivuston toiminnalle. Kaikkiin muihin evästetyyppeihin tarvitsemme suostumuksesi.",
+    "description": "Evästeet ovat pieniä tekstitiedostoja, jotka sivusto tallentaa selaimeesi. Evästeet, joita sivusto tarvitsee toimiakseen, ovat aina käytössä. Kaikkien muiden evästeiden osalta sinä valitset, saammeko käyttää niitä, ja voit muuttaa valintaasi milloin tahansa.",
     "privacyLink": "Lisätietoja on {link}.",
     "privacyLinkText": "Tietosuojakäytännössämme",
     "controllerText": "{controller} on henkilötietojesi käsittelystä vastaava rekisterinpitäjä.",
@@ -29,19 +29,19 @@
   "categories": {
     "necessary": {
       "name": "Välttämättömät",
-      "description": "Välttämättömät evästeet tekevät verkkosivustosta käyttökelpoisen mahdollistamalla perustoiminnot kuten sivunavigaation ja pääsyn suojatuille alueille. Verkkosivusto ei voi toimia kunnolla ilman näitä evästeitä."
+      "description": "Välttämättömiä sivuston toiminnalle, esimerkiksi evästevalintasi muistamiseen. Ne ovat aina käytössä."
     },
     "preferences": {
       "name": "Asetukset",
-      "description": "Asetusevästeet mahdollistavat verkkosivuston muistavan tietoja, jotka vaikuttavat sivuston käyttäytymiseen tai ulkoasuun, kuten ensisijainen kielesi tai alueesi."
+      "description": "Ne muistavat sivustolla tekemäsi valinnat, kuten kielesi tai alueesi, jotta sinun ei tarvitse tehdä niitä uudelleen."
     },
     "analytics": {
       "name": "Tilastolliset",
-      "description": "Tilastolliset evästeet auttavat verkkosivustojen omistajia ymmärtämään, miten kävijät käyttävät sivustoja, keräämällä ja raportoimalla tietoja anonyymisti."
+      "description": "Ne auttavat meitä näkemään, miten kävijät käyttävät sivustoa, esimerkiksi mitä sivuja katsotaan ja kuinka kauan. Ne voivat käyttää tunnistetta, joka tunnistaa selaimesi myöhemmillä käynneillä."
     },
     "marketing": {
       "name": "Markkinointi",
-      "description": "Markkinointievästeitä käytetään kävijöiden seuraamiseen verkkosivustoilla. Tarkoituksena on näyttää mainoksia, jotka ovat osuvia ja kiinnostavia yksittäiselle käyttäjälle ja siten arvokkaampia julkaisijoille ja kolmansien osapuolten mainostajille."
+      "description": "Käytetään mainosten tulosten mittaamiseen ja sinulle osuvien mainosten näyttämiseen tällä sivustolla ja muilla. Ne voivat käyttää tunnistetta, joka tunnistaa selaimesi eri sivustoilla."
     }
   },
   "closeButton": {
@@ -51,8 +51,8 @@
     "ariaLabel": "Hallitse evästeasetuksia"
   },
   "aria": {
-    "toggleLabel": "{name}-evästeet",
-    "toggleLabelAlwaysOn": "{name}-evästeet (aina aktiiviset)"
+    "toggleLabel": "Evästeet: {name}",
+    "toggleLabelAlwaysOn": "Evästeet: {name} (aina aktiiviset)"
   },
   "cookieTable": {
     "name": "Nimi",

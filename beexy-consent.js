@@ -23,7 +23,7 @@
        reach 2.x (a literal @v1 tag is an immutable pin, not a floating
        alias). See CLAUDE.md Rule 11 and LESSONS.md (2026-05-29 incident;
        2026-09-18 immutable-pin correction). */
-    var BANNER_VERSION = '1.17.0';
+    var BANNER_VERSION = '1.17.1';
 
     /* Banner-owned cookie name. Single source of truth so the
        start-up upgrade, cfg, AUTO_NECESSARY_COOKIES, and the
@@ -789,7 +789,7 @@
                     necessary: { name: 'Necessary', description: 'Required for the website to function.' },
                     preferences: { name: 'Preferences', description: 'Remember your preferences.' },
                     analytics: { name: 'Statistics', description: 'Help us understand how visitors use this website.' },
-                    marketing: { name: 'Marketing', description: 'Used to track visitors across websites.' }
+                    marketing: { name: 'Marketing', description: 'Used for ads and to measure their results.' }
                 },
                 closeButton: { ariaLabel: 'Dismiss' },
                 widget: { ariaLabel: 'Manage cookie preferences' },

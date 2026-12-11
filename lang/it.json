@@ -1,8 +1,8 @@
 {
   "_license": "Copyright (c) 2025-2026 Voxxy Creative Lab Limited. All rights reserved. Proprietary and confidential. Unauthorized copying, modification, or use is strictly prohibited.",
   "banner": {
-    "title": "Utilizziamo i cookie per alimentare la creatività",
-    "description": "Utilizziamo i cookie per personalizzare contenuti e annunci, per fornire funzionalità dei social media e per analizzare il nostro traffico. Condividiamo inoltre informazioni sull’utilizzo del nostro sito con i nostri partner di social media, pubblicità e analisi, che possono combinarle con altre informazioni fornite dall’utente o raccolte durante l’utilizzo dei loro servizi."
+    "title": "Utilizziamo i cookie",
+    "description": "Alcuni cookie sono necessari per il funzionamento di questo sito web. Lei decide se possiamo utilizzare anche cookie per preferenze, statistiche e marketing. Questi possono raccogliere dati personali, come un identificativo del suo browser e le pagine che visita. In Dettagli può vedere i cookie trovati su questo sito web e, quando è noto, il relativo fornitore. Può modificare la sua scelta in qualsiasi momento con il pulsante nell’angolo in basso della pagina."
   },
   "tabs": {
     "consent": "Consenso",
@@ -19,7 +19,7 @@
   },
   "about": {
     "title": "Informazioni sui cookie",
-    "description": "I cookie sono piccoli file di testo che possono essere utilizzati dai siti web per rendere più efficiente l’esperienza dell’utente. La legge stabilisce che possiamo memorizzare i cookie sul suo dispositivo se sono strettamente necessari per il funzionamento di questo sito. Per tutti gli altri tipi di cookie abbiamo bisogno del suo permesso.",
+    "description": "I cookie sono piccoli file di testo che un sito web salva nel suo browser. I cookie di cui il sito web ha bisogno per funzionare sono sempre attivi. Per tutti gli altri cookie è lei a scegliere se possiamo usarli, e può modificare la sua scelta in qualsiasi momento.",
     "privacyLink": "Per maggiori informazioni, consulti la nostra {link}.",
     "privacyLinkText": "Informativa sulla Privacy",
     "controllerText": "{controller} è il titolare del trattamento dei suoi dati personali.",
@@ -29,19 +29,19 @@
   "categories": {
     "necessary": {
       "name": "Necessari",
-      "description": "I cookie necessari contribuiscono a rendere un sito web utilizzabile abilitando funzioni di base come la navigazione della pagina e l’accesso alle aree protette del sito web. Il sito web non può funzionare correttamente senza questi cookie."
+      "description": "Necessari per il funzionamento del sito web, per esempio per ricordare la sua scelta sui cookie. Sono sempre attivi."
     },
     "preferences": {
       "name": "Preferenze",
-      "description": "I cookie di preferenza consentono a un sito web di ricordare informazioni che modificano il comportamento o l’aspetto del sito, come la lingua preferita o la regione in cui ci si trova."
+      "description": "Ricordano le scelte che fa sul sito web, come la lingua o la regione, così non deve rifarle."
     },
     "analytics": {
       "name": "Statistiche",
-      "description": "I cookie statistici aiutano i proprietari dei siti web a capire come i visitatori interagiscono con i siti raccogliendo e trasmettendo informazioni in forma anonima."
+      "description": "Ci aiutano a vedere come i visitatori usano il sito web, per esempio quali pagine vengono visualizzate e per quanto tempo. Possono usare un identificativo che riconosce il suo browser nelle visite successive."
     },
     "marketing": {
       "name": "Marketing",
-      "description": "I cookie di marketing vengono utilizzati per tracciare i visitatori sui siti web. L’intenzione è quella di visualizzare annunci pertinenti e coinvolgenti per il singolo utente e quindi di maggior valore per editori e inserzionisti di terze parti."
+      "description": "Servono a misurare i risultati degli annunci e a mostrarle annunci pertinenti, su questo sito web e su altri. Possono usare un identificativo che riconosce il suo browser su siti web diversi."
     }
   },
   "closeButton": {
@@ -115,6 +115,6 @@
   },
   "unknownCookies": {
     "title": "Cookie sconosciuti",
-    "intro": "Questi cookie sono stati rilevati nella pagina ma la loro finalità non è stata classificata. Contatta il proprietario del sito se desideri ulteriori dettagli."
+    "intro": "Questi cookie sono stati rilevati nella pagina ma la loro finalità non è stata classificata. Contatti il proprietario del sito se desidera ulteriori dettagli."
   }
 }
