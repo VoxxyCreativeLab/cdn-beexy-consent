@@ -23,7 +23,7 @@
        reach 2.x (a literal @v1 tag is an immutable pin, not a floating
        alias). See CLAUDE.md Rule 11 and LESSONS.md (2026-05-29 incident;
        2026-09-18 immutable-pin correction). */
-    var BANNER_VERSION = '1.17.1';
+    var BANNER_VERSION = '1.17.2';
 
     /* Banner-owned cookie name. Single source of truth so the
        start-up upgrade, cfg, AUTO_NECESSARY_COOKIES, and the
@@ -326,6 +326,23 @@
         if (!trimmed) return '';
         if (!FAMILY_REGEX.test(trimmed)) return '';
         return trimmed;
+    }
+
+    /* resolveFontStack | the banner's CSS font-family value.
+       With a font URL: the named family (Plus Jakarta Sans when empty) before
+       the fallbacks, as since 1.2.1. Without one (since 1.17.2): a named
+       family, such as Arial, before the system stack, so a font installed on
+       visitors' devices needs no stylesheet; no name gives the system stack.
+       The name passes sanitizeFamily() first. Byte-identical to
+       test/unit/resolveFontStack.fixture.js (indentation aside). */
+    function resolveFontStack(fontUrl, fontFamily) {
+        var family = sanitizeFamily(fontFamily);
+        var systemStack = '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif';
+        if (fontUrl) {
+            return '"' + (family || 'Plus Jakarta Sans') + '", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
+        }
+        if (family) return '"' + family + '", ' + systemStack;
+        return systemStack;
     }
 
     /* cleanUrl | strips invisible characters (zero-width spaces, BOM, NBSP,
@@ -3345,18 +3362,16 @@
                 '<button class="beexy-consent-btn beexy-consent-accept-btn">' + getText('buttons.allowAll') + '</button>';
         }
 
-        /* Font: self-host or use system stack.
-           To use Plus Jakarta Sans, set window.beexyConsentFontUrl to your self-hosted CSS.
-           To use a different family (e.g. Inter), set BOTH window.beexyConsentFontUrl
-           AND window.beexyConsentFontFamily to the exact CSS family name. Empty
-           beexyConsentFontFamily defaults to "Plus Jakarta Sans" for backwards
+        /* Font: a name alone, a self-hosted stylesheet, or the system stack.
+           A font installed on visitors' devices (Arial, Verdana, Georgia,
+           Times New Roman, Courier New, Trebuchet MS) works with only
+           window.beexyConsentFontFamily set (since 1.17.2). Any other family
+           (e.g. Inter) also needs window.beexyConsentFontUrl, a self-hosted CSS.
+           A URL with no family name requests "Plus Jakarta Sans", for backwards
            compatibility. Do NOT use Google Fonts directly | sends user IP
            to Google before consent. */
         var fontCSS = cfg.fontUrl ? '@import url("' + cfg.fontUrl + '");' : '';
-        var requestedFamily = sanitizeFamily(cfg.fontFamily) || 'Plus Jakarta Sans';
-        var fontFamily = cfg.fontUrl
-            ? '"' + requestedFamily + '", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif'
-            : '-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif';
+        var fontFamily = resolveFontStack(cfg.fontUrl, cfg.fontFamily);
 
         /* Corner radius presets: [banner, buttons/tabs, tab pills] */
         var radiusMap = { pill: ['40px', '24px', '20px'], rounded: ['20px', '12px', '9px'], soft: ['8px', '6px', '4px'], sharp: ['2px', '2px', '1px'] };
