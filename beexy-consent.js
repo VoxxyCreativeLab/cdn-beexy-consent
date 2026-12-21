@@ -23,7 +23,7 @@
        reach 2.x (a literal @v1 tag is an immutable pin, not a floating
        alias). See CLAUDE.md Rule 11 and LESSONS.md (2026-05-29 incident;
        2026-09-18 immutable-pin correction). */
-    var BANNER_VERSION = '1.17.2';
+    var BANNER_VERSION = '1.18.0';
 
     /* Banner-owned cookie name. Single source of truth so the
        start-up upgrade, cfg, AUTO_NECESSARY_COOKIES, and the
@@ -56,6 +56,8 @@
        window.beexyConsentKnobColor       = 'background'; // "on" switch knob: 'background' (unset = the Button text color; Outline buttons: the Background color)
        window.beexyConsentOverlayColor    = 'text';      // blur layer: 'text' | 'background' (unset = the Primary color)
        window.beexyConsentButtonTextUppercase = true;    // button texts in capitals (unset = as written)
+       window.beexyConsentAllowAllPosition = 'left';     // Allow all button on the left on wide screens (unset = on the right)
+       window.beexyConsentCustomizeButtonStyle = 'outline'; // opt-in Customize button in the outline look (unset = the same style as Allow all)
        window.beexyConsentAgencyLogoUrl   = '';           // agency badge logo (replaces Voxxy badge)
        window.beexyConsentAgencyUrl       = '';           // agency website URL (replaces Voxxy URL)
        ═══════════════════════════════════════════════ */
@@ -587,6 +589,11 @@
         knobColor: window.beexyConsentKnobColor,
         overlayColor: window.beexyConsentOverlayColor,
         buttonTextUppercase: window.beexyConsentButtonTextUppercase === true,
+        /* Allow all position and the Customize look (backlog 111), read strictly: anything
+           but the one non-default value keeps the layout every site has. Built per:
+           docs/superpowers/plans/2026-12-18-allow-all-position-build.md */
+        allowAllPosition: window.beexyConsentAllowAllPosition === 'left' ? 'left' : 'right',
+        customizeButtonStyle: window.beexyConsentCustomizeButtonStyle === 'outline' ? 'outline' : 'same',
         agencyLogoUrl: cleanUrl(window.beexyConsentAgencyLogoUrl),
         agencyUrl: cleanUrl(window.beexyConsentAgencyUrl),
         badgeLogoUrl: cleanUrl(window.beexyConsentBadgeLogoUrl)
@@ -3351,7 +3358,7 @@
         if (btnConfig === 'full') {
             consentButtons =
                 '<button class="beexy-consent-btn beexy-consent-accept-btn">' + getText('buttons.allowAll') + '</button>' +
-                '<button class="beexy-consent-btn beexy-consent-customize-btn">' + getText('buttons.customize') + '</button>' +
+                '<button class="beexy-consent-btn' + (cfg.customizeButtonStyle === 'outline' ? ' beexy-consent-btn-secondary' : '') + ' beexy-consent-customize-btn">' + getText('buttons.customize') + '</button>' +
                 '<button class="beexy-consent-btn beexy-consent-deny-btn">' + getText('buttons.denyAll') + '</button>';
         } else if (btnConfig === 'accept-manage') {
             consentButtons =
@@ -3879,7 +3886,9 @@
             '.beexy-consent-actions {' +
                 'padding: var(--beexy-consent-d-action-pad-t) var(--beexy-consent-d-pad-x) var(--beexy-consent-d-action-pad-b);' +
                 'display: flex;' +
-                'flex-direction: row-reverse;' +
+                /* Allow all stands first in the code: row-reverse puts it on the right,
+                   row on the left (1.18.0). Narrow screens stack the row below. */
+                'flex-direction: ' + (cfg.allowAllPosition === 'left' ? 'row' : 'row-reverse') + ';' +
                 'gap: var(--beexy-consent-d-action-gap);' +
                 'flex-shrink: 0;' +
             '}' +
@@ -4006,6 +4015,23 @@
                           'box-shadow: 0 4px 10px rgba(0,0,0,0.20) !important;' +
                       '}';
                   })()
+                : '') +
+
+            /* The opt-in Customize button in the outline look (1.18.0): its own rule, naming
+               only Customize, in the Primary color with every button style; the opt-out rule
+               above stays as it was. Built per:
+               docs/superpowers/plans/2026-12-18-allow-all-position-review.md */
+            (btnConfig === 'full' && cfg.customizeButtonStyle === 'outline'
+                ? '.beexy-consent-customize-btn.beexy-consent-btn-secondary {' +
+                      'background: transparent !important;' +
+                      'color: var(--beexy-consent-primary) !important;' +
+                      'border-color: var(--beexy-consent-primary) !important;' +
+                      'box-shadow: 0 2px 6px rgba(0,0,0,0.14) !important;' +
+                  '}' +
+                  '.beexy-consent-customize-btn.beexy-consent-btn-secondary:hover {' +
+                      'background: ' + pRgba(0.1) + ' !important;' +
+                      'box-shadow: 0 4px 10px rgba(0,0,0,0.20) !important;' +
+                  '}'
                 : '') +
 
             /* BACKLOG #66: round the bottom corners to the shell radius so the
