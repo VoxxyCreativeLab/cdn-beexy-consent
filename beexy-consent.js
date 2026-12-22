@@ -23,7 +23,7 @@
        reach 2.x (a literal @v1 tag is an immutable pin, not a floating
        alias). See CLAUDE.md Rule 11 and LESSONS.md (2026-05-29 incident;
        2026-09-18 immutable-pin correction). */
-    var BANNER_VERSION = '1.18.0';
+    var BANNER_VERSION = '1.19.0';
 
     /* Banner-owned cookie name. Single source of truth so the
        start-up upgrade, cfg, AUTO_NECESSARY_COOKIES, and the
@@ -1595,6 +1595,208 @@
 
     function getLuma(rgb) {
         return (rgb[0] * 0.2126 + rgb[1] * 0.7152 + rgb[2] * 0.0722) / 255;
+    }
+
+    /* Readable colors (1.19.0, backlog 112 and 113). Each part the banner draws in a
+       site color on its own background keeps that color when it reads (text 4.5 to 1,
+       the Close button and the keyboard focus ring 3 to 1, at rest and on its hover
+       tint), else takes the Text color, else black or white; the dimmed texts get only
+       the strength they need. The formula is WCAG 2.2's; getLuma above applies its
+       weights to raw values and stays for the shade and the automatic button text.
+       Logic-identical companions in test/unit/readableColors.fixture.js; keep the two
+       in sync. Design: docs/superpowers/specs/2026-12-21-button-contrast-design.md.
+       Built per: docs/superpowers/plans/2026-12-21-button-contrast-build.md */
+    function wcagLuminance(rgb) {
+        var c = [rgb[0] / 255, rgb[1] / 255, rgb[2] / 255];
+        for (var i = 0; i < 3; i++) {
+            c[i] = c[i] <= 0.04045 ? c[i] / 12.92 : Math.pow((c[i] + 0.055) / 1.055, 2.4);
+        }
+        return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2];
+    }
+
+    function contrastRatio(a, b) {
+        var la = wcagLuminance(a);
+        var lb = wcagLuminance(b);
+        return (Math.max(la, lb) + 0.05) / (Math.min(la, lb) + 0.05);
+    }
+
+    function surfaceShade(bRgb, si) {
+        var magnitudeMap = { subtle: 0.06, light: 0.12, medium: 0.20, strong: 0.30 };
+        var bgLuma = getLuma(bRgb);
+        var magnitude;
+        if (si === 'auto' || !magnitudeMap[si]) {
+            if (bgLuma > 0.85) { magnitude = 0.10; }
+            else if (bgLuma > 0.6) { magnitude = 0.12; }
+            else if (bgLuma > 0.3) { magnitude = 0.15; }
+            else { magnitude = 0.20; }
+        } else {
+            magnitude = magnitudeMap[si];
+        }
+        if (bgLuma < 0.5) {
+            return [
+                Math.min(255, Math.round(bRgb[0] + (255 - bRgb[0]) * magnitude)),
+                Math.min(255, Math.round(bRgb[1] + (255 - bRgb[1]) * magnitude)),
+                Math.min(255, Math.round(bRgb[2] + (255 - bRgb[2]) * magnitude))
+            ];
+        }
+        return [
+            Math.max(0, Math.round(bRgb[0] * (1 - magnitude))),
+            Math.max(0, Math.round(bRgb[1] * (1 - magnitude))),
+            Math.max(0, Math.round(bRgb[2] * (1 - magnitude)))
+        ];
+    }
+
+    function blendRgb(fg, alpha, bg) {
+        return [
+            Math.round(alpha * fg[0] + (1 - alpha) * bg[0]),
+            Math.round(alpha * fg[1] + (1 - alpha) * bg[1]),
+            Math.round(alpha * fg[2] + (1 - alpha) * bg[2])
+        ];
+    }
+
+    function blackOrWhite(bgs) {
+        var black = Infinity;
+        var white = Infinity;
+        for (var i = 0; i < bgs.length; i++) {
+            black = Math.min(black, contrastRatio([0, 0, 0], bgs[i]));
+            white = Math.min(white, contrastRatio([255, 255, 255], bgs[i]));
+        }
+        return black >= white ? [0, 0, 0] : [255, 255, 255];
+    }
+
+    function colorOn(cand, bg) {
+        return cand.alpha === undefined ? cand.rgb : blendRgb(cand.rgb, cand.alpha, bg);
+    }
+
+    function lowestRatio(cand, bgs) {
+        var low = Infinity;
+        for (var i = 0; i < bgs.length; i++) {
+            low = Math.min(low, contrastRatio(colorOn(cand, bgs[i]), bgs[i]));
+        }
+        return low;
+    }
+
+    function pickReadable(cands, rest, hover, min) {
+        var all = hover ? rest.concat([hover]) : rest;
+        var i;
+        for (i = 0; i < cands.length; i++) {
+            if (lowestRatio(cands[i], all) >= min) return { c: cands[i], tint: hover ? 'kept' : 'none' };
+        }
+        for (i = 0; i < cands.length; i++) {
+            if (lowestRatio(cands[i], rest) >= min) return { c: cands[i], tint: 'dropped' };
+        }
+        return { c: cands[cands.length - 1], tint: 'dropped' };
+    }
+
+    function solidCandidates(site, text, rest) {
+        return [
+            { how: 'kept', rgb: site },
+            { how: 'text', rgb: text },
+            { how: 'blackOrWhite', rgb: blackOrWhite(rest) }
+        ];
+    }
+
+    function dimCandidates(text, start, rest) {
+        var out = [];
+        for (var i = 0; ; i++) {
+            var a = Math.min(1, Math.round((start + i * 0.05) * 100) / 100);
+            out.push({ how: a === start ? 'kept' : 'raised', rgb: text, alpha: a });
+            if (a === 1) break;
+        }
+        out.push({ how: 'blackOrWhite', rgb: blackOrWhite(rest) });
+        return out;
+    }
+
+    function readableColors(c) {
+        var parts = {};
+        var B = c.bg, S = c.surface, P = c.primary, T = c.text, O = c.outline;
+        function part(name, cands, rest, hover, min) {
+            var r = pickReadable(cands, rest, hover, min);
+            parts[name] = {
+                how: r.c.how, rgb: r.c.rgb, alpha: r.c.alpha, tint: r.tint, min: min,
+                site: cands[0].rgb, siteAlpha: cands[0].alpha,
+                siteRatio: lowestRatio(cands[0], rest),
+                ratio: lowestRatio(r.c, rest),
+                hoverRatio: r.tint === 'kept' ? lowestRatio(r.c, [hover]) : null
+            };
+        }
+        if (c.customizeRule) part('customize', solidCandidates(P, T, [B]), [B], blendRgb(P, 0.1, B), 4.5);
+        if (c.secondaryRule) {
+            var sec = c.buttonStyle === 'filled' ? P : O;
+            part('secondary', solidCandidates(sec, T, [B]), [B], blendRgb(sec, 0.1, B), 4.5);
+        }
+        if (c.buttonStyle === 'outline') {
+            part('outlineButtons', solidCandidates(O, T, [B]), [B], blendRgb(O, 0.15, B), 4.5);
+            part('outlineActiveTab', solidCandidates(O, T, [S]), [S], null, 4.5);
+        }
+        part('closeX', solidCandidates(P, T, [B]), [B], null, 3);
+        part('focusRing', solidCandidates(P, T, [B, S]), [B, S], null, 3);
+        part('featuresLink', solidCandidates(P, T, [B]), [B], null, 4.5);
+        part('textDim', dimCandidates(T, 0.7, [B]), [B], null, 4.5);
+        part('tabDim', dimCandidates(T, 0.7, [S]), [S], blendRgb(P, 0.12, S), 4.5);
+        part('doNotSell', dimCandidates(T, 0.55, [B]), [B], null, 4.5);
+        part('badge', dimCandidates(T, 0.6, [B]), [B], null, 4.5);
+        return parts;
+    }
+
+    function isHexColor(s) {
+        return typeof s === 'string' && /^#([0-9a-fA-F]{3}|[0-9a-fA-F]{6})$/.test(s);
+    }
+
+    function solidCss(q, siteCss, textCss) {
+        if (!q || q.how === 'kept') return siteCss;
+        if (q.how === 'text') return textCss;
+        return q.rgb[0] === 0 ? '#000000' : '#ffffff';
+    }
+
+    function tintCss(q, todayCss) {
+        return q && q.tint === 'dropped' ? 'transparent' : todayCss;
+    }
+
+    function dimRgbaCss(q, tRgb, start) {
+        if (q && q.how === 'blackOrWhite') return q.rgb[0] === 0 ? '#000000' : '#ffffff';
+        return 'rgba(' + tRgb[0] + ',' + tRgb[1] + ',' + tRgb[2] + ',' + (q ? q.alpha : start) + ')';
+    }
+
+    function dimOpacityCss(q, start) {
+        if (q && q.how === 'blackOrWhite') return 'color: ' + (q.rgb[0] === 0 ? '#000000' : '#ffffff') + ';opacity: 1;';
+        return 'color: var(--beexy-consent-text);opacity: ' + (q ? q.alpha : start) + ';';
+    }
+
+    function readableLabel(name) {
+        var labels = {
+            customize: 'Customize button (outline)',
+            secondary: 'Manage preferences and Deny all (second style)',
+            outlineButtons: 'Buttons (Outline style)',
+            outlineActiveTab: 'Active tab (Outline style)',
+            closeX: 'Close button',
+            focusRing: 'Keyboard focus ring',
+            featuresLink: 'Features link',
+            textDim: 'Texts on the Background',
+            tabDim: 'Tab names and expand arrows',
+            doNotSell: 'Do Not Sell or Share',
+            badge: 'Privacy by badge'
+        };
+        return labels[name] || name;
+    }
+
+    function readableChanges(parts) {
+        var out = [];
+        for (var name in parts) {
+            if (!Object.prototype.hasOwnProperty.call(parts, name)) continue;
+            var q = parts[name];
+            if (q.how === 'kept' && q.tint !== 'dropped') continue;
+            var from = q.siteAlpha !== undefined
+                ? 'the Text color at ' + Math.round(q.siteAlpha * 100) + '%'
+                : 'rgb(' + q.site[0] + ', ' + q.site[1] + ', ' + q.site[2] + ')';
+            var to = q.how === 'blackOrWhite' ? (q.rgb[0] === 0 ? 'black' : 'white')
+                : q.how === 'text' ? 'the Text color'
+                : q.alpha !== undefined ? 'the Text color at ' + Math.round(q.alpha * 100) + '%'
+                : 'the same color';
+            out.push(readableLabel(name) + ': ' + from + ' reads ' + (Math.floor(q.siteRatio * 100) / 100).toFixed(2) +
+                ' to 1, needs ' + q.min + ' to 1; uses ' + to + (q.tint === 'dropped' ? ', without its hover tint' : ''));
+        }
+        return out;
     }
 
     /* Banner design choices (1.17.0): the widget colors, the "on" knob color
@@ -3263,39 +3465,12 @@
         /* Surface intensity: how much the bg shifts for tabs/category headers.
            Direction is always luminance-aware: light bg → darken, dark bg → lighten.
            Presets control magnitude only. Auto picks both magnitude and direction. */
-        var si = cfg.surfaceIntensity;
-        var bgLuma = getLuma(bRgb);
-        var darkBg = bgLuma < 0.5;
         /* Widget glow: content color on dark widget bg (bright glow), widget bg on light (dark shadow) */
-
-
-        var magnitudeMap = { subtle: 0.06, light: 0.12, medium: 0.20, strong: 0.30 };
-        var magnitude;
-
-        if (si === 'auto' || !magnitudeMap[si]) {
-            /* auto, luminance-aware magnitude */
-            if (bgLuma > 0.85) { magnitude = 0.10; }
-            else if (bgLuma > 0.6) { magnitude = 0.12; }
-            else if (bgLuma > 0.3) { magnitude = 0.15; }
-            else { magnitude = 0.20; }
-        } else {
-            magnitude = magnitudeMap[si];
-        }
-
-        var surface;
-        if (darkBg) {
-            /* Lighten: blend toward white */
-            surface = 'rgb(' +
-                Math.min(255, Math.round(bRgb[0] + (255 - bRgb[0]) * magnitude)) + ',' +
-                Math.min(255, Math.round(bRgb[1] + (255 - bRgb[1]) * magnitude)) + ',' +
-                Math.min(255, Math.round(bRgb[2] + (255 - bRgb[2]) * magnitude)) + ')';
-        } else {
-            /* Darken: blend toward black */
-            surface = 'rgb(' +
-                Math.max(0, Math.round(bRgb[0] * (1 - magnitude))) + ',' +
-                Math.max(0, Math.round(bRgb[1] * (1 - magnitude))) + ',' +
-                Math.max(0, Math.round(bRgb[2] * (1 - magnitude))) + ')';
-        }
+        /* The shade as numbers (1.19.0), so the readability check can measure on it; the
+           string is the same as before. Built per:
+           docs/superpowers/plans/2026-12-21-button-contrast-build.md */
+        var sRgb = surfaceShade(bRgb, cfg.surfaceIntensity);
+        var surface = 'rgb(' + sRgb[0] + ',' + sRgb[1] + ',' + sRgb[2] + ')';
 
         var privacyLink = cfg.privacyPolicyUrl
             ? ' ' + getText('about.privacyLink').replace('{link}', '<a href="' + cfg.privacyPolicyUrl + '" target="_blank" rel="noopener" style="color:var(--beexy-consent-text) !important;text-decoration:underline;">' + getText('about.privacyLinkText') + '</a>')
@@ -3384,6 +3559,34 @@
         var radiusMap = { pill: ['40px', '24px', '20px'], rounded: ['20px', '12px', '9px'], soft: ['8px', '6px', '4px'], sharp: ['2px', '2px', '1px'] };
         var radii = radiusMap[cfg.cornerStyle] || radiusMap.rounded;
 
+        /* Readable colors (1.19.0, backlog 112 and 113): one choice per part, made once,
+           before the styles are written. Only hex colors are measured (the template sends
+           hex only); any other value leaves every part as before. Built per:
+           docs/superpowers/plans/2026-12-21-button-contrast-build.md */
+        var readable = isHexColor(cfg.primaryColor) && isHexColor(cfg.bgColor) && isHexColor(cfg.textColor) && isHexColor(btnOutline)
+            ? readableColors({
+                primary: pRgb, bg: bRgb, text: tRgb, outline: oRgb, surface: sRgb,
+                buttonStyle: cfg.buttonStyle,
+                customizeRule: btnConfig === 'full' && cfg.customizeButtonStyle === 'outline',
+                secondaryRule: btnConfig !== 'full'
+            })
+            : {};
+        if (window.beexyConsentEnableDebugLogging) {
+            var readableLines = readableChanges(readable);
+            if (readableLines.length > 0) {
+                console.groupCollapsed('[Beexy Consent] Colors adjusted for readability');
+                for (var rl = 0; rl < readableLines.length; rl++) console.log(readableLines[rl]);
+                console.groupEnd();
+            }
+        }
+        var textVar = 'var(--beexy-consent-text)';
+        var customizeColor = solidCss(readable.customize, 'var(--beexy-consent-primary)', textVar);
+        var outlineBtnColor = solidCss(readable.outlineButtons, 'var(--beexy-consent-btn-outline)', textVar);
+        var outlineTabColor = solidCss(readable.outlineActiveTab, 'var(--beexy-consent-btn-outline)', textVar);
+        var closeColor = solidCss(readable.closeX, 'var(--beexy-consent-primary)', textVar);
+        var linkColor = solidCss(readable.featuresLink, 'var(--beexy-consent-primary)', textVar);
+        var ringColor = solidCss(readable.focusRing, cfg.primaryColor, cfg.textColor);
+
         var css = '' +
             fontCSS +
 
@@ -3396,7 +3599,8 @@
                 '--beexy-consent-text: ' + cfg.textColor + ';' +
                 '--beexy-consent-surface: ' + surface + ';' +
                 '--beexy-consent-primary-dark: ' + primaryDark + ';' +
-                '--beexy-consent-text-dim: ' + tRgba(0.7) + ';' +
+                '--beexy-consent-text-dim: ' + dimRgbaCss(readable.textDim, tRgb, 0.7) + ';' +
+                '--beexy-consent-tab-dim: ' + dimRgbaCss(readable.tabDim, tRgb, 0.7) + ';' +
                 '--beexy-consent-border: ' + tRgba(0.12) + ';' +
                 '--beexy-consent-border-hover: ' + tRgba(0.22) + ';' +
                 '--beexy-consent-radius: ' + radii[0] + ';' +
@@ -3573,8 +3777,7 @@
             '}' +
             '.beexy-consent-badge-text {' +
                 'font-size: 9px;' +
-                'color: var(--beexy-consent-text);' +
-                'opacity: 0.6;' +
+                dimOpacityCss(readable.badge, 0.6) +
                 'line-height: 1;' +
                 'font-family: var(--beexy-consent-font);' +
             '}' +
@@ -3614,7 +3817,7 @@
                 'position: absolute;' +
                 'top: 50%; left: 50%;' +
                 'width: 16px; height: 2px;' +
-                'background: var(--beexy-consent-primary);' +
+                'background: ' + closeColor + ';' +
                 'border-radius: 1px;' +
             '}' +
             '.beexy-consent-close-btn::before { transform: translate(-50%, -50%) rotate(45deg); }' +
@@ -3638,13 +3841,13 @@
                 'font-family: var(--beexy-consent-font);' +
                 'font-size: 13px;' +
                 'font-weight: 500;' +
-                'color: var(--beexy-consent-text-dim);' +
+                'color: var(--beexy-consent-tab-dim);' +
                 'cursor: pointer;' +
                 'border-radius: var(--beexy-consent-radius-sm);' +
                 'transition: background 0.2s ease;' +
                 'letter-spacing: 0.3px;' +
             '}' +
-            '.beexy-consent-tab:hover { background: ' + pRgba(0.12) + '; }' +
+            '.beexy-consent-tab:hover { background: ' + tintCss(readable.tabDim, pRgba(0.12)) + '; }' +
             '.beexy-consent-tab.beexy-consent-active {' +
                 'background: var(--beexy-consent-primary);' +
                 'color: var(--beexy-consent-btn-text);' +
@@ -3655,8 +3858,8 @@
             (cfg.buttonStyle === 'outline'
                 ? '.beexy-consent-tab.beexy-consent-active {' +
                       'background: transparent;' +
-                      'color: var(--beexy-consent-btn-outline);' +
-                      'border: var(--beexy-consent-border-width) solid var(--beexy-consent-btn-outline);' +
+                      'color: ' + outlineTabColor + ';' +
+                      'border: var(--beexy-consent-border-width) solid ' + outlineTabColor + ';' +
                       'box-shadow: none;' +
                   '}'
                 : cfg.buttonStyle === 'filled-outline'
@@ -3672,10 +3875,10 @@
                with !important. Values mirror the tab rules above. */
             (function () {
                 var aBg = cfg.buttonStyle === 'outline' ? 'transparent' : 'var(--beexy-consent-primary)';
-                var aFg = cfg.buttonStyle === 'outline' ? 'var(--beexy-consent-btn-outline)' : 'var(--beexy-consent-btn-text)';
+                var aFg = cfg.buttonStyle === 'outline' ? outlineTabColor : 'var(--beexy-consent-btn-text)';
                 return '.beexy-consent-tab {' +
                         'background: var(--beexy-consent-surface) !important;' +
-                        'color: var(--beexy-consent-text-dim) !important;' +
+                        'color: var(--beexy-consent-tab-dim) !important;' +
                         'text-transform: none !important;' +
                     '}' +
                     '.beexy-consent-tab.beexy-consent-active {' +
@@ -3721,7 +3924,7 @@
                 'margin: 0 0 8px;' +
                 'font-family: var(--beexy-consent-font);' +
                 'font-size: 12px;' +
-                'color: var(--beexy-consent-primary) !important;' + /* CI-2d: beat host a{color!important} */
+                'color: ' + linkColor + ' !important;' + /* CI-2d: beat host a{color!important} */
                 'text-decoration: none;' +
                 'font-weight: 600;' +
                 'letter-spacing: 0.2px;' +
@@ -3735,7 +3938,7 @@
                 'text-decoration: underline;' +
             '}' +
             '.beexy-consent-features-link:focus-visible {' +
-                'outline: 2px solid var(--beexy-consent-primary);' +
+                'outline: 2px solid ' + ringColor + ';' +
                 'outline-offset: 2px;' +
                 'border-radius: 2px;' +
             '}' +
@@ -3822,7 +4025,7 @@
 
             '.beexy-consent-expand-icon {' +
                 'width: 8px; height: 8px;' +
-                'border: 1.5px solid var(--beexy-consent-text-dim);' +
+                'border: 1.5px solid var(--beexy-consent-tab-dim);' +
                 'border-right: none;' +
                 'border-top: none;' +
                 'transform: rotate(-45deg);' +
@@ -3916,8 +4119,8 @@
                 /* Outline: outline-colored border + text, transparent bg */
                 ? '.beexy-consent-btn {' +
                       'background: transparent;' +
-                      'color: var(--beexy-consent-btn-outline);' +
-                      'border-color: var(--beexy-consent-btn-outline);' +
+                      'color: ' + outlineBtnColor + ';' +
+                      'border-color: ' + outlineBtnColor + ';' +
                       /* Rest-state drop shadow so outline buttons read as tappable
                          on light or busy pages. Uses a neutral black alpha (not the
                          outline color): a color-keyed shadow is invisible against a
@@ -3929,7 +4132,7 @@
                       'box-shadow: 0 2px 6px rgba(0,0,0,0.14);' +
                   '}' +
                   '.beexy-consent-btn:hover {' +
-                      'background: ' + oRgba(0.15) + ';' +
+                      'background: ' + tintCss(readable.outlineButtons, oRgba(0.15)) + ';' +
                       'box-shadow: 0 4px 10px rgba(0,0,0,0.20);' +
                   '}'
                 : cfg.buttonStyle === 'filled-outline'
@@ -3970,8 +4173,8 @@
             (function () {
                 var bg, fg, bd, bgH, bdH;
                 if (cfg.buttonStyle === 'outline') {
-                    bg = 'transparent'; fg = 'var(--beexy-consent-btn-outline)'; bd = 'var(--beexy-consent-btn-outline)';
-                    bgH = oRgba(0.15); bdH = 'var(--beexy-consent-btn-outline)';
+                    bg = 'transparent'; fg = outlineBtnColor; bd = outlineBtnColor;
+                    bgH = tintCss(readable.outlineButtons, oRgba(0.15)); bdH = outlineBtnColor;
                 } else if (cfg.buttonStyle === 'filled-outline') {
                     bg = 'var(--beexy-consent-primary)'; fg = 'var(--beexy-consent-btn-text)'; bd = 'var(--beexy-consent-btn-text)';
                     bgH = 'var(--beexy-consent-primary-dark)'; bdH = 'var(--beexy-consent-btn-text)';
@@ -3998,8 +4201,8 @@
                Outline/filled-outline: use btn-outline color (consistent with overall style). */
             (btnConfig !== 'full'
                 ? (function () {
-                      var secColor = cfg.buttonStyle === 'filled' ? 'var(--beexy-consent-primary)' : 'var(--beexy-consent-btn-outline)';
-                      var secHover = cfg.buttonStyle === 'filled' ? pRgba(0.1) : oRgba(0.1);
+                      var secColor = solidCss(readable.secondary, cfg.buttonStyle === 'filled' ? 'var(--beexy-consent-primary)' : 'var(--beexy-consent-btn-outline)', 'var(--beexy-consent-text)');
+                      var secHover = tintCss(readable.secondary, cfg.buttonStyle === 'filled' ? pRgba(0.1) : oRgba(0.1));
                       /* Same neutral drop shadow given to outline buttons, so the
                          deny-in-opt-out-region action reads as tappable and stays
                          equal-weight with the primary action. Neutral (not color-keyed)
@@ -4024,12 +4227,12 @@
             (btnConfig === 'full' && cfg.customizeButtonStyle === 'outline'
                 ? '.beexy-consent-customize-btn.beexy-consent-btn-secondary {' +
                       'background: transparent !important;' +
-                      'color: var(--beexy-consent-primary) !important;' +
-                      'border-color: var(--beexy-consent-primary) !important;' +
+                      'color: ' + customizeColor + ' !important;' +
+                      'border-color: ' + customizeColor + ' !important;' +
                       'box-shadow: 0 2px 6px rgba(0,0,0,0.14) !important;' +
                   '}' +
                   '.beexy-consent-customize-btn.beexy-consent-btn-secondary:hover {' +
-                      'background: ' + pRgba(0.1) + ' !important;' +
+                      'background: ' + tintCss(readable.customize, pRgba(0.1)) + ' !important;' +
                       'box-shadow: 0 4px 10px rgba(0,0,0,0.20) !important;' +
                   '}'
                 : '') +
@@ -4168,8 +4371,7 @@
                 'padding: 0;' +
                 'font-size: 11px;' +
                 'text-decoration: underline;' +
-                'color: var(--beexy-consent-text);' +
-                'opacity: 0.55;' +
+                dimOpacityCss(readable.doNotSell, 0.55) +
                 'cursor: pointer;' +
                 'font-family: var(--beexy-consent-font);' +
                 'line-height: 1.4;' +
@@ -4204,7 +4406,14 @@
                elements (widget is position:fixed) ignore the relative. */
             '#' + cfg.bannerId + ' button:focus-visible,' +
             '#' + cfg.bannerId + ' .beexy-consent-badge:focus-visible,' +
-            '#' + cfg.bannerId + ' .beexy-consent-toggle:focus-visible,' +
+            '#' + cfg.bannerId + ' .beexy-consent-toggle:focus-visible {' +
+                'outline: 3px solid ' + ringColor + ';' +
+                'outline-offset: 2px;' +
+                'position: relative;' +
+                'z-index: 1;' +
+            '}' +
+            /* The floating widget sits on the site's page, which the banner cannot
+               measure, so its ring keeps the Primary color (1.19.0). */
             '#' + cfg.widgetId + ':focus-visible {' +
                 'outline: 3px solid ' + cfg.primaryColor + ';' +
                 'outline-offset: 2px;' +
@@ -4225,7 +4434,7 @@
                thickness + 3:1 contrast | this 3px solid primaryColor clears
                both regardless of offset. */
             '#' + cfg.bannerId + '.beexy-consent-shell-focused {' +
-                'outline: 3px solid ' + cfg.primaryColor + ';' +
+                'outline: 3px solid ' + ringColor + ';' +
                 'outline-offset: 0;' +
             '}' +
 
