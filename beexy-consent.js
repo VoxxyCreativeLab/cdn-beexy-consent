@@ -23,7 +23,7 @@
        reach 2.x (a literal @v1 tag is an immutable pin, not a floating
        alias). See CLAUDE.md Rule 11 and LESSONS.md (2026-05-29 incident;
        2026-09-18 immutable-pin correction). */
-    var BANNER_VERSION = '1.19.0';
+    var BANNER_VERSION = '1.19.1';
 
     /* Banner-owned cookie name. Single source of truth so the
        start-up upgrade, cfg, AUTO_NECESSARY_COOKIES, and the
@@ -4429,12 +4429,14 @@
                removes the class and transfers focus to the Consent tab so the
                inner :focus-visible ring takes over. Offset is 0 so the ring
                sits flush against the banner's 1px border, reading as a
-               continuous outer edge rather than a floating halo. WCAG 2.4.7
-               only requires visibility; 2.4.13 (AAA) requires >= 2 CSS px
-               thickness + 3:1 contrast | this 3px solid primaryColor clears
-               both regardless of offset. */
+               continuous outer edge rather than a floating halo. Every visitor
+               sees it on each open. It keeps the Primary color (1.19.1, backlog
+               117, as up to 1.18.0) and is not measured: it sits on the banner
+               box, not on a control, and goes away at the first navigation key,
+               when the controls' own rings take over in the 1.19.0 ring color.
+               Built per: docs/superpowers/plans/2026-12-22-banner-frame-build.md */
             '#' + cfg.bannerId + '.beexy-consent-shell-focused {' +
-                'outline: 3px solid ' + ringColor + ';' +
+                'outline: 3px solid ' + cfg.primaryColor + ';' +
                 'outline-offset: 0;' +
             '}' +
 
